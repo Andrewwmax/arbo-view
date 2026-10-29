@@ -28,9 +28,11 @@ import numpy as np
 
 try:
     import geopandas as gpd
+    import pandas as pd
     import shapely
+    import fiona
 except ImportError:
-    print("[ERRO] geopandas e shapely são necessários para a conversão de vetores.")
+    print("[ERRO] geopandas, pandas, shapely e fiona são necessários para a conversão de vetores.")
     print("Execute com: /usr/bin/python3 src/scripts/convert_gpkg_to_geojson.py")
     sys.exit(1)
 
@@ -137,10 +139,14 @@ def get_layer_sources(neighborhood: str) -> dict[str, Path | None]:
 
         es_list = list(latest_out.glob("04_Selecao_Especies/especies_selecionadas_*.gpkg"))
         sources["especies_selecionadas"] = es_list[0] if es_list else None
+
+        md_list = list(latest_out.glob("03_Matriz_Decisao/matriz_decisao_*.gpkg"))
+        sources["matriz_decisao"] = md_list[0] if md_list else None
     else:
         sources["pixels_vagos"] = None
         sources["metrica_aptidao"] = None
         sources["especies_selecionadas"] = None
+        sources["matriz_decisao"] = None
 
     return sources
 
@@ -173,6 +179,48 @@ def convert_single_gpkg(gpkg_path: Path, output_geojson_path: Path, layer_id: st
         return True
     except Exception as e:
         print(f"  [ERRO] Falha ao converter {gpkg_path.name}: {e}")
+        return False
+
+def extract_and_convert_buffers(matriz_gpkg_path: Path, output_geojson_path: Path) -> bool:
+    """Extrai todas as camadas de buffer (buffer_*) do GPKG da Matriz de Decisão, unifica e salva como GeoJSON WGS 84."""
+    if not matriz_gpkg_path or not matriz_gpkg_path.exists():
+        return False
+
+    try:
+        layers = fiona.listlayers(matriz_gpkg_path)
+        buffer_layers = [l for l in layers if l.startswith("buffer_")]
+        if not buffer_layers:
+            print(f"  [VAZIO] Nenhuma camada de buffer encontrada em {matriz_gpkg_path.name}")
+            return False
+
+        gdfs = []
+        for bl in buffer_layers:
+            sub_gdf = gpd.read_file(matriz_gpkg_path, layer=bl)
+            if not sub_gdf.empty:
+                # Rotular o tipo de buffer para o painel de inspeção
+                tipo_clean = bl.replace("buffer_", "").replace("_", " ").title()
+                sub_gdf["tipo_buffer"] = tipo_clean
+                sub_gdf["descricao"] = f"Zona de Exclusão Física: {tipo_clean}"
+                if sub_gdf.crs is None:
+                    sub_gdf.set_crs(epsg=31984, inplace=True)
+                if sub_gdf.crs.to_string() != "EPSG:4326":
+                    sub_gdf = sub_gdf.to_crs(epsg=4326)
+                gdfs.append(sub_gdf)
+
+        if not gdfs:
+            return False
+
+        combined = pd.concat(gdfs, ignore_index=True)
+        combined = combined[combined.geometry.notnull() & combined.geometry.is_valid]
+        if len(combined) == 0:
+            return False
+
+        output_geojson_path.parent.mkdir(parents=True, exist_ok=True)
+        combined.to_file(output_geojson_path, driver="GeoJSON")
+        print(f"  ✓ buffers_exclusao: {len(combined)} feições ({', '.join(buffer_layers)}) -> {output_geojson_path.name}")
+        return True
+    except Exception as e:
+        print(f"  [ERRO BUFFERS] Falha ao extrair buffers de {matriz_gpkg_path.name}: {e}")
         return False
 
 def convert_geotiff_to_wgs84_png(tif_path: Path, output_png_path: Path, colormap_name: str = "YlGn", is_rgb: bool = False):
@@ -390,6 +438,15 @@ def run_conversion():
         }
 
         for layer_id, gpkg_file in sources.items():
+            if layer_id == "matriz_decisao":
+                # Conversão multi-camada especializada para buffers de exclusão
+                buf_out_path = dest_vector_dir / "buffers_exclusao.geojson"
+                if gpkg_file and extract_and_convert_buffers(gpkg_file, buf_out_path):
+                    total_vector_converted += 1
+                elif not gpkg_file:
+                    print("  [PULADO] Nenhuma fonte GPKG disponível para 'buffers_exclusao'")
+                continue
+
             target_name = filename_map.get(layer_id, f"{layer_id}.geojson")
             out_path = dest_vector_dir / target_name
             if gpkg_file:
