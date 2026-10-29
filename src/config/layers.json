@@ -182,7 +182,7 @@
           "type": "geojson",
           "url": "data/{neighborhood}/vector/calcadas.geojson",
           "opacity": 0.9,
-          "visible": true,
+          "visible": false,
           "pane": "polygonVectorPane",
           "style": {
             "color": "#64748b",
@@ -204,7 +204,7 @@
           "type": "geojson",
           "url": "data/{neighborhood}/vector/postes.geojson",
           "opacity": 1.0,
-          "visible": true,
+          "visible": false,
           "pane": "markerVectorPane",
           "style": {
             "color": "#dc2626",
@@ -226,7 +226,7 @@
           "type": "geojson",
           "url": "data/{neighborhood}/vector/rede_baixa_tensao.geojson",
           "opacity": 0.9,
-          "visible": true,
+          "visible": false,
           "pane": "lineVectorPane",
           "style": {
             "color": "#ea580c",
@@ -247,7 +247,7 @@
           "type": "geojson",
           "url": "data/{neighborhood}/vector/rede_media_tensao.geojson",
           "opacity": 0.95,
-          "visible": true,
+          "visible": false,
           "pane": "lineVectorPane",
           "style": {
             "color": "#dc2626",
@@ -366,7 +366,7 @@
           "type": "geojson",
           "url": "data/{neighborhood}/vector/metrica_aptidao.geojson",
           "opacity": 0.95,
-          "visible": false,
+          "visible": true,
           "pane": "markerVectorPane",
           "legend": {
             "type": "continuous",
@@ -388,7 +388,7 @@
           "type": "geojson",
           "url": "data/{neighborhood}/vector/especies_selecionadas.geojson",
           "opacity": 1.0,
-          "visible": false,
+          "visible": true,
           "pane": "markerVectorPane",
           "style": {
             "color": "#047857",
