@@ -139,6 +139,33 @@ document.addEventListener("DOMContentLoaded", async () => {
     });
   }
 
+  // Botão de Sincronização / Conversão de GPKG
+  const btnSync = document.getElementById("btn-sync-gpkg");
+  if (btnSync) {
+    btnSync.addEventListener("click", async () => {
+      btnSync.disabled = true;
+      const originalText = btnSync.innerHTML;
+      btnSync.innerHTML = `<span class="spinner" style="border-color: #3b82f6; border-top-color: transparent;"></span> Convertendo...`;
+      try {
+        const res = await fetch("/api/convert-gpkg", { method: "POST" });
+        if (res.ok) {
+          alert("✓ Camadas GPKG convertidas e atualizadas com sucesso para GeoJSON!");
+          // Recarregar camadas do bairro atual
+          const currentN = neighborhoodSelect ? neighborhoodSelect.value : "vitoria_ilhadofrade";
+          await layerManager.setNeighborhood(currentN);
+        } else {
+          alert("Aviso: Conversão via API não respondeu (você pode executar python3 src/scripts/convert_gpkg_to_geojson.py no terminal).");
+        }
+      } catch (err) {
+        console.warn("API de conversão offline:", err);
+        alert("Servidor estático sem backend ativo. Para converter GPKGs, execute:\npython3 src/scripts/convert_gpkg_to_geojson.py");
+      } finally {
+        btnSync.disabled = false;
+        btnSync.innerHTML = originalText;
+      }
+    });
+  }
+
   // Alternância de painéis laterais com invalidação de tamanho do mapa
   if (btnToggleLeft && panelLeft) {
     btnToggleLeft.addEventListener("click", () => {
