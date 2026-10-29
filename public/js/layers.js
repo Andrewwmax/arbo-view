@@ -219,15 +219,30 @@ export class LayerManager {
   }
 
   /**
-   * Converte pontos em CircleMarker com raios e cores configuradas
+   * Converte pontos em CircleMarker com raios e cores configuradas.
+   * Se for a camada metrica_aptidao, interpola a cor pelo gradiente RdYlGn usando 'indice_vegetacao'.
    */
   createPointMarker(layerConfig, feature, latlng, opacity) {
     const cfgStyle = layerConfig.style || {};
-    const radius = cfgStyle.radius || 4;
-    const color = cfgStyle.color || "#e53e3e";
-    const fillColor = cfgStyle.fillColor || color;
-    const weight = cfgStyle.weight !== undefined ? cfgStyle.weight : 1.5;
-    const fillOpacity = cfgStyle.fillOpacity !== undefined ? cfgStyle.fillOpacity * opacity : 0.85 * opacity;
+    let radius = cfgStyle.radius || 4.5;
+    let color = cfgStyle.color || "#e53e3e";
+    let fillColor = cfgStyle.fillColor || color;
+    let weight = cfgStyle.weight !== undefined ? cfgStyle.weight : 1.5;
+    let fillOpacity = cfgStyle.fillOpacity !== undefined ? cfgStyle.fillOpacity * opacity : 0.85 * opacity;
+
+    // Caso especial: Métrica Espacial com degradê RdYlGn baseado em 'indice_vegetacao'
+    if (layerConfig.id === "metrica_aptidao" && feature && feature.properties) {
+      const val = feature.properties.indice_vegetacao !== undefined 
+        ? feature.properties.indice_vegetacao 
+        : (feature.properties.ndvi !== undefined ? feature.properties.ndvi : 0.0);
+      
+      const dynamicColor = this.getRdYlGnColor(val, -0.5, 0.3);
+      fillColor = dynamicColor;
+      color = "#1e293b"; // Borda contrastante escura suave
+      radius = 5.0;
+      weight = 1.2;
+      fillOpacity = 0.95 * opacity;
+    }
 
     return L.circleMarker(latlng, {
       pane: layerConfig.pane || "markerVectorPane",
@@ -238,6 +253,57 @@ export class LayerManager {
       fillColor: fillColor,
       fillOpacity: fillOpacity
     });
+  }
+
+  /**
+   * Interpola cores pelo gradiente RdYlGn (Red -> Yellow -> Green)
+   * RdYlGn: #d73027 (vermelho) -> #fee08b (amarelo) -> #1a9850 (verde)
+   * @param {number} value Valor de entrada (ex: indice_vegetacao)
+   * @param {number} min Limite inferior (padrão -0.5)
+   * @param {number} max Limite superior (padrão 0.3)
+   * @returns {string} Cor em formato hex ou rgb
+   */
+  getRdYlGnColor(value, min = -0.5, max = 0.3) {
+    if (value === undefined || value === null || isNaN(value)) {
+      return "#fee08b"; // Fallback neutro
+    }
+    
+    // Normalizar entre 0 e 1
+    const t = Math.max(0, Math.min(1, (value - min) / (max - min)));
+
+    // Paleta RdYlGn interpolada em 5 pontos
+    // 0.0: [215, 48, 39]   (#d73027 - vermelho intenso)
+    // 0.25: [252, 141, 89]  (#fc8d59 - laranja)
+    // 0.5: [254, 224, 139] (#fee08b - amarelo)
+    // 0.75: [145, 207, 96] (#91cf60 - verde claro)
+    // 1.0: [26, 152, 80]   (#1a9850 - verde escuro)
+    const stops = [
+      { p: 0.0, r: 215, g: 48, b: 39 },
+      { p: 0.25, r: 252, g: 141, b: 89 },
+      { p: 0.5, r: 254, g: 224, b: 139 },
+      { p: 0.75, r: 145, g: 207, b: 96 },
+      { p: 1.0, r: 26, g: 152, b: 80 }
+    ];
+
+    let lower = stops[0];
+    let upper = stops[stops.length - 1];
+
+    for (let i = 0; i < stops.length - 1; i++) {
+      if (t >= stops[i].p && t <= stops[i + 1].p) {
+        lower = stops[i];
+        upper = stops[i + 1];
+        break;
+      }
+    }
+
+    const range = upper.p - lower.p;
+    const factor = range > 0 ? (t - lower.p) / range : 0;
+
+    const r = Math.round(lower.r + factor * (upper.r - lower.r));
+    const g = Math.round(lower.g + factor * (upper.g - lower.g));
+    const b = Math.round(lower.b + factor * (upper.b - lower.b));
+
+    return `rgb(${r}, ${g}, ${b})`;
   }
 
   /**
@@ -326,10 +392,19 @@ export class LayerManager {
         leafletLayer.eachLayer((child) => {
           if (child.setStyle) {
             const cfgStyle = config.style || {};
-            child.setStyle({
+            const childStyle = {
               opacity: opacity,
               fillOpacity: (cfgStyle.fillOpacity !== undefined ? cfgStyle.fillOpacity : 0.85) * opacity
-            });
+            };
+            // Se for metrica_aptidao, manter a cor RdYlGn calculada
+            if (config.id === "metrica_aptidao" && child.feature && child.feature.properties) {
+              const val = child.feature.properties.indice_vegetacao !== undefined
+                ? child.feature.properties.indice_vegetacao
+                : (child.feature.properties.ndvi !== undefined ? child.feature.properties.ndvi : 0.0);
+              childStyle.fillColor = this.getRdYlGnColor(val, -0.5, 0.3);
+              childStyle.color = "#1e293b";
+            }
+            child.setStyle(childStyle);
           }
         });
       }

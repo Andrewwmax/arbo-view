@@ -284,24 +284,24 @@
 			"layers": [
 				{
 					"id": "metrica_aptidao",
-					"title": "Métrica Espacial de Aptidão (MEp: 0-100)",
+					"title": "Métrica Espacial (Índice de Vegetação / Aptidão)",
 					"type": "geojson",
 					"url": "data/{neighborhood}/vector/metrica_aptidao.geojson",
-					"opacity": 0.9,
+					"opacity": 0.95,
 					"visible": false,
 					"pane": "markerVectorPane",
 					"legend": {
 						"type": "continuous",
-						"min": 0,
-						"max": 100,
-						"gradient": "linear-gradient(to right, #ef4444, #f59e0b, #10b981)"
+						"min": -0.5,
+						"max": 0.3,
+						"gradient": "linear-gradient(to right, #d73027, #fc8d59, #fee08b, #d9ef8b, #91cf60, #1a9850)"
 					},
 					"metadata": {
-						"objective": "Quantificar o grau de viabilidade física de plantio para cada local.",
+						"objective": "Aferição contínua do índice espectral de vegetação e pontuação de aptidão.",
 						"source": "Cálculo multivariado no pipeline arbo-process",
-						"method": "ME_p = (w1*Norm(Lc) + w2*Norm(Dp) + w3*Norm(Dre)) * Prod(Ci)",
+						"method": "Gradiente espectral RdYlGn aplicado sobre o campo 'indice_vegetacao' (MSAVI)",
 						"crs": "WGS 84 (EPSG:4326)",
-						"interpretation": "0: Inapto; 1-39: Baixa Aptidão; 40-69: Moderada Aptidão; 70-100: Alta Aptidão."
+						"interpretation": "Vermelho: Solo exposto/antrópico ralo (alta prioridade de plantio); Verde: Vegetação já consolidada."
 					}
 				},
 				{

@@ -20,6 +20,7 @@ def test_layers_js_exists_and_contains_layer_manager():
     assert "createGeoJSONLayer" in content
     assert "getFeatureStyle" in content
     assert "createPointMarker" in content
+    assert "getRdYlGnColor" in content
     assert "setLayerOpacity" in content
     assert "toggleLayer" in content
     assert "fetchGeoJSON" in content

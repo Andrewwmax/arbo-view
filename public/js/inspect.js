@@ -79,9 +79,14 @@ export class FeatureInspector {
         <div class="popup-row"><strong>Risco:</strong> <span>Alto risco de interrupção e curto-circuito</span></div>
       `;
     }
-    // 4. Métrica Espacial (MEp)
+    // 4. Métrica Espacial (MEp) e Índice de Vegetação
     else if (layerId === "metrica_aptidao") {
-      const mep = props.ME_p !== undefined ? props.ME_p : (props.mep !== undefined ? props.mep : 78);
+      const mep = props.ME_p !== undefined ? props.ME_p : (props.me_p !== undefined ? props.me_p : 78);
+      const indVeg = props.indice_vegetacao !== undefined 
+        ? props.indice_vegetacao.toFixed(3) 
+        : (props.ndvi !== undefined ? props.ndvi.toFixed(3) : "—");
+      const tipoIndice = props.tipo_indice || "MSAVI";
+
       let classeAptidao = "Alta Aptidão";
       let badgeClass = "badge-success";
       if (mep === 0) { classeAptidao = "Inapto (Colisão)"; badgeClass = "badge-danger"; }
@@ -89,8 +94,10 @@ export class FeatureInspector {
       else if (mep < 70) { classeAptidao = "Moderada Aptidão"; badgeClass = "badge-info"; }
 
       specificBody = `
-        <div class="popup-row"><strong>Pontuação MEp:</strong> <span class="popup-score">${mep} / 100</span></div>
+        <div class="popup-row"><strong>Índice (${tipoIndice}):</strong> <span class="popup-score">${indVeg}</span></div>
+        <div class="popup-row"><strong>Pontuação MEp:</strong> <span>${typeof mep === 'number' ? mep.toFixed(1) : mep} / 100</span></div>
         <div class="popup-row"><strong>Classificação:</strong> <span class="popup-badge ${badgeClass}">${classeAptidao}</span></div>
+        <div class="popup-row"><strong>Largura Calçada:</strong> <span>${props.largura_calcada_m !== undefined ? props.largura_calcada_m.toFixed(2) + ' m' : '—'}</span></div>
       `;
     }
     // 5. Espécies Recomendadas / Cova Selecionada
