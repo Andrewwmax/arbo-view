@@ -34,6 +34,8 @@
         "postes",
         "fiacao_baixa_tensao",
         "fiacao_media_tensao",
+        "rede_agua",
+        "rede_esgoto",
         "buffers_exclusao"
       ]
     },

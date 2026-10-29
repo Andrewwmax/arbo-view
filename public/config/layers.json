@@ -261,6 +261,48 @@
             "crs": "WGS 84 (EPSG:4326)",
             "interpretation": "Sob fia\u00e7\u00e3o de m\u00e9dia tens\u00e3o ativa, esp\u00e9cies com porte superior a 5 metros s\u00e3o proibidas."
           }
+        },
+        {
+          "id": "rede_agua",
+          "title": "Rede Subterr\u00e2nea: \u00c1gua Pot\u00e1vel",
+          "type": "geojson",
+          "url": "data/{neighborhood}/vector/rede_agua.geojson",
+          "opacity": 0.85,
+          "visible": false,
+          "pane": "lineVectorPane",
+          "style": {
+            "color": "#0284c7",
+            "weight": 2.2,
+            "dashArray": "4, 2"
+          },
+          "metadata": {
+            "objective": "Tra\u00e7ado das tubula\u00e7\u00f5es subterr\u00e2neas de abastecimento de \u00e1gua tratada.",
+            "source": "Mapeamento amostral de redes subterr\u00e2neas urbanas",
+            "method": "Digitaliza\u00e7\u00e3o georreferenciada da rede hidrossanit\u00e1ria",
+            "crs": "WGS 84 (EPSG:4326)",
+            "interpretation": "Exige sele\u00e7\u00e3o de esp\u00e9cies com ra\u00edzes pivotantes profundas de baixa agressividade mec\u00e2nica."
+          }
+        },
+        {
+          "id": "rede_esgoto",
+          "title": "Rede Subterr\u00e2nea: Esgoto Sanit\u00e1rio",
+          "type": "geojson",
+          "url": "data/{neighborhood}/vector/rede_esgoto.geojson",
+          "opacity": 0.85,
+          "visible": false,
+          "pane": "lineVectorPane",
+          "style": {
+            "color": "#854d0e",
+            "weight": 2.2,
+            "dashArray": "5, 3"
+          },
+          "metadata": {
+            "objective": "Tra\u00e7ado dos coletores e emiss\u00e1rios subterr\u00e2neos de esgotamento sanit\u00e1rio.",
+            "source": "Mapeamento amostral da infraestrutura subterr\u00e2nea",
+            "method": "Vetoriza\u00e7\u00e3o linear georreferenciada de redes de esgoto",
+            "crs": "WGS 84 (EPSG:4326)",
+            "interpretation": "Gera buffer de exclus\u00e3o r\u00edgida de 1,0m para evitar rompimento e infiltra\u00e7\u00e3o radicular."
+          }
         }
       ]
     },

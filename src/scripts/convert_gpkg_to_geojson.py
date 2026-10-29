@@ -129,7 +129,20 @@ def get_layer_sources(neighborhood: str) -> dict[str, Path | None]:
         in_dir / "São Mateus - Tensão Média_gpkg_reproj_norm_merged_valid.gpkg"
     ])
 
-    # 5. Outputs mais recentes
+    # 5. Redes Subterrâneas Hidrossanitárias (Água e Esgoto)
+    sources["rede_agua"] = find_first_existing([
+        in_dir / "agua/agua_real.gpkg",
+        in_dir / "agua" / f"{short_name.capitalize()} Agua.gpkg",
+        in_dir / f"agua_{short_name}.gpkg"
+    ])
+
+    sources["rede_esgoto"] = find_first_existing([
+        in_dir / "esgoto/esgoto_real.gpkg",
+        in_dir / "esgoto" / f"{short_name.capitalize()} Esgoto.gpkg",
+        in_dir / f"esgoto_{short_name}.gpkg"
+    ])
+
+    # 6. Outputs mais recentes
     if latest_out:
         pv_list = list(latest_out.glob("01_Pixels_Vagos/pixels_vagos_*.gpkg"))
         sources["pixels_vagos"] = pv_list[0] if pv_list else None
@@ -432,6 +445,8 @@ def run_conversion():
             "postes": "postes.geojson",
             "fiacao_baixa_tensao": "rede_baixa_tensao.geojson",
             "fiacao_media_tensao": "rede_media_tensao.geojson",
+            "rede_agua": "rede_agua.geojson",
+            "rede_esgoto": "rede_esgoto.geojson",
             "pixels_vagos": "pixels_vagos.geojson",
             "metrica_aptidao": "metrica_aptidao.geojson",
             "especies_selecionadas": "especies_selecionadas.geojson"
