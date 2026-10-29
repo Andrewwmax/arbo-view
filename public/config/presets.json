@@ -32,7 +32,8 @@
         "limite_bairro",
         "calcadas",
         "postes",
-        "fiacao_aerea",
+        "fiacao_baixa_tensao",
+        "fiacao_media_tensao",
         "buffers_exclusao"
       ]
     },

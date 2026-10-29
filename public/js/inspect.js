@@ -64,11 +64,19 @@ export class FeatureInspector {
         <div class="popup-row"><strong>Buffer de Exclusão:</strong> <span class="popup-badge badge-danger">Raio Rígido 1,5m</span></div>
       `;
     }
-    // 3. Fiação Aérea
-    else if (layerId === "fiacao_aerea") {
+    // 3. Fiação Aérea (Baixa e Média Tensão)
+    else if (layerId === "fiacao_baixa_tensao") {
       specificBody = `
-        <div class="popup-row"><strong>Rede:</strong> <span>${props.tensao === "media" ? "Média Tensão (13.8 kV)" : "Baixa Tensão (Secundária)"}</span></div>
-        <div class="popup-row"><strong>Restrição Arbórea:</strong> <span>Porte máximo restrito a 5 metros</span></div>
+        <div class="popup-row"><strong>Rede:</strong> <span class="popup-badge badge-warning">Baixa Tensão (BT)</span></div>
+        <div class="popup-row"><strong>Finalidade:</strong> <span>Distribuição secundária domiciliar</span></div>
+        <div class="popup-row"><strong>Restrição Arbórea:</strong> <span>Exige podas regulares de condução</span></div>
+      `;
+    }
+    else if (layerId === "fiacao_media_tensao") {
+      specificBody = `
+        <div class="popup-row"><strong>Rede:</strong> <span class="popup-badge badge-danger">Média Tensão (MT - 13.8 kV)</span></div>
+        <div class="popup-row"><strong>Restrição Crítica:</strong> <span>Porte arbóreo estritamente ≤ 5 metros</span></div>
+        <div class="popup-row"><strong>Risco:</strong> <span>Alto risco de interrupção e curto-circuito</span></div>
       `;
     }
     // 4. Métrica Espacial (MEp)

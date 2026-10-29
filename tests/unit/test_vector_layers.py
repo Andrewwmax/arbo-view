@@ -50,7 +50,7 @@ def test_sample_geojson_fixtures_valid():
     data_dir = REPO_ROOT / "public" / "data" / "vitoria_ilhadofrade" / "vector"
     assert data_dir.exists(), "Diretório de dados vetoriais de Vitória deve existir"
 
-    for file_name in ["bairro_limite.geojson", "postes.geojson", "calcadas.geojson", "rede_eletrica.geojson"]:
+    for file_name in ["bairro_limite.geojson", "postes.geojson", "calcadas.geojson", "rede_baixa_tensao.geojson", "rede_media_tensao.geojson"]:
         geojson_path = data_dir / file_name
         assert geojson_path.exists(), f"Fixture {file_name} deve existir"
         with open(geojson_path, "r", encoding="utf-8") as f:
