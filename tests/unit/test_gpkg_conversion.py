@@ -13,7 +13,8 @@ def test_convert_script_exists():
     script_path = REPO_ROOT / "src" / "scripts" / "convert_gpkg_to_geojson.py"
     assert script_path.exists(), "src/scripts/convert_gpkg_to_geojson.py deve existir"
     content = script_path.read_text(encoding="utf-8")
-    assert "SOURCES_BY_NEIGHBORHOOD" in content
+    assert "find_latest_output_dir" in content
+    assert "INPUT_BASE_DIR" in content
     assert "convert_single_gpkg" in content
     assert "EPSG:4326" in content
 
