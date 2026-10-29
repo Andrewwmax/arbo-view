@@ -1,6 +1,6 @@
 # Issue 06: Painel Informativo Metodológico Contextual
 
-**Status:** `ready-for-agent`  
+**Status:** `closed`  
 **Tipo:** AFK  
 **Parent:** [.scratch/arbo-view/PRD.md](../PRD.md)
 
@@ -10,11 +10,11 @@ Implementar o componente de interface do painel lateral direito (`Região 3 — 
 
 ## Acceptance criteria
 
-- [ ] Painel lateral direito exibe estado vazio inicial com orientações claras para o usuário selecionar uma camada.
-- [ ] Seleção de qualquer camada do catálogo renderiza imediatamente seus metadados científicos nas 5 seções estruturadas (Identificação, Objetivo, Procedência, Método, Interpretação).
-- [ ] O texto metodológico do MSAVI explicita o papel da fórmula de Qi et al. (1994) na mitigação do background de solo urbano e na preservação da coerência com a monografia.
-- [ ] Botão de recolher/expandir o painel direito funciona suavemente, disparando `map.invalidateSize()`.
-- [ ] Testes de renderização do painel verificando injeção correta de texto a partir do catálogo.
+- [x] Painel lateral direito exibe estado vazio inicial com orientações claras para o usuário selecionar uma camada.
+- [x] Seleção de qualquer camada do catálogo renderiza imediatamente seus metadados científicos nas 5 seções estruturadas (Identificação, Objetivo, Procedência, Método, Interpretação).
+- [x] O texto metodológico do MSAVI explicita o papel da fórmula de Qi et al. (1994) na mitigação do background de solo urbano e na preservação da coerência com a monografia.
+- [x] Botão de recolher/expandir o painel direito funciona suavemente, disparando `map.invalidateSize()`.
+- [x] Testes de renderização do painel verificando injeção correta de texto a partir do catálogo.
 
 ## Blocked by
 

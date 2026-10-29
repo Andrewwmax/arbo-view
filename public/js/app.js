@@ -7,6 +7,7 @@ import { ControlsManager } from "./controls.js";
 import { CatalogManager } from "./catalog.js";
 import { PresetsManager } from "./presets.js";
 import { LayerManager } from "./layers.js";
+import { InfoPanelManager } from "./info.js";
 
 console.log("🌿 arbo-view inicializado com sucesso.");
 
@@ -24,7 +25,11 @@ document.addEventListener("DOMContentLoaded", async () => {
   // 3. Inicialização do LayerManager (GeoJSON e Rasters)
   const layerManager = new LayerManager(map);
 
-  // 4. Inicialização e Carga do Catálogo de Camadas
+  // 4. Inicialização do Painel de Informações Metodológicas
+  const infoManager = new InfoPanelManager("info-panel");
+  infoManager.renderEmptyState();
+
+  // 5. Inicialização e Carga do Catálogo de Camadas
   const catalogManager = new CatalogManager("config/layers.json");
   const presetsManager = new PresetsManager("config/presets.json");
 
@@ -38,27 +43,41 @@ document.addEventListener("DOMContentLoaded", async () => {
     console.error("Falha ao inicializar catálogo:", err);
   }
 
-  // 5. Conexão de Eventos do Catálogo ao LayerManager
+  // 6. Conexão de Eventos do Catálogo ao LayerManager e InfoPanelManager
   catalogManager.on("layerToggle", async (layerId, visible, layerConfig) => {
     await layerManager.toggleLayer(layerId, visible, layerConfig);
+    if (visible && layerConfig) {
+      infoManager.renderLayerInfo(layerConfig);
+    }
   });
 
   catalogManager.on("layerOpacity", (layerId, opacity, layerConfig) => {
     layerManager.setLayerOpacity(layerId, opacity);
   });
 
-  // 6. Carregar camadas configuradas inicialmente como visible: true (tanto raster quanto vetor)
+  catalogManager.on("layerSelect", (layerConfig) => {
+    infoManager.renderLayerInfo(layerConfig);
+  });
+
+  // 7. Carregar camadas configuradas inicialmente como visible: true (tanto raster quanto vetor)
+  let initialVisibleLayer = null;
   if (catalogManager.catalogData && catalogManager.catalogData.groups) {
     for (const group of catalogManager.catalogData.groups) {
       for (const layer of group.layers) {
         if (layer.visible) {
+          if (!initialVisibleLayer) initialVisibleLayer = layer;
           await layerManager.addLayer(layer);
         }
       }
     }
   }
 
-  // 7. Inicialização dos Presets
+  // Se houver camada ativa inicial, exibir suas informações
+  if (initialVisibleLayer) {
+    infoManager.renderLayerInfo(initialVisibleLayer);
+  }
+
+  // 8. Inicialização dos Presets
   await presetsManager.load();
   presetsManager.init(async (activeLayerIds, preset) => {
     console.log(`Aplicando ${preset.title}:`, activeLayerIds);
@@ -75,7 +94,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     });
   });
 
-  // 8. Seletores e Elementos da Interface
+  // 9. Seletores e Elementos da Interface
   const neighborhoodSelect = document.getElementById("neighborhood-select");
   const btnReset = document.getElementById("btn-reset-view");
   const btnPresent = document.getElementById("btn-presentation-mode");
