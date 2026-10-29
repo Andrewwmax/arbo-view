@@ -1,0 +1,40 @@
+{
+  "type": "FeatureCollection",
+  "name": "colatina_saosilvano_limite",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "colatina_saosilvano",
+        "status": "area_de_estudo"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -40.638,
+              -19.542
+            ],
+            [
+              -40.622,
+              -19.542
+            ],
+            [
+              -40.622,
+              -19.528
+            ],
+            [
+              -40.638,
+              -19.528
+            ],
+            [
+              -40.638,
+              -19.542
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

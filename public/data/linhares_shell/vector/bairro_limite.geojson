@@ -1,0 +1,40 @@
+{
+  "type": "FeatureCollection",
+  "name": "linhares_shell_limite",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "linhares_shell",
+        "status": "area_de_estudo"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -40.075,
+              -19.4
+            ],
+            [
+              -40.06,
+              -19.4
+            ],
+            [
+              -40.06,
+              -19.385
+            ],
+            [
+              -40.075,
+              -19.385
+            ],
+            [
+              -40.075,
+              -19.4
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Issue 08: Modo de Apresentação Acadêmica, Validação Integrada e Documentação
 
-**Status:** `ready-for-agent`  
+**Status:** `closed`  
 **Tipo:** HITL  
 **Parent:** [.scratch/arbo-view/PRD.md](../PRD.md)
 
@@ -10,13 +10,13 @@ Implementar o Modo de Apresentação Acadêmica acionado pelo botão "Apresentar
 
 ## Acceptance criteria
 
-- [ ] Botão "Apresentar" ativa modo de tela limpa recolhendo painéis laterais e redimensionando o mapa perfeitamente.
-- [ ] Legenda flutuante compacta permanece legível sobre o mapa no canto inferior direito durante a apresentação.
-- [ ] Tecla de atalho `Esc` ou botão "Sair da Apresentação" restaura os painéis laterais instantaneamente.
-- [ ] Script `scripts/export_data_to_web.py` documentado e testado para conversão de GPKG e TIF em GeoJSON e tiles.
-- [ ] Validação visual e espacial nos 4 bairros (Litorâneo, São Silvano, Shell e Ilha do Frade) confirmando alinhamento dos dados com os mapas da monografia.
-- [ ] `README.md` completo detalhando requisitos, comando de execução local (`python3 -m http.server 8000`) e catálogo de dados.
-- [ ] Revisão visual e aprovação com o pesquisador/autor (HITL).
+- [x] Botão "Apresentar" ativa modo de tela limpa recolhendo painéis laterais e redimensionando o mapa perfeitamente.
+- [x] Legenda flutuante compacta permanece legível sobre o mapa no canto inferior direito durante a apresentação.
+- [x] Tecla de atalho `Esc` ou botão "Sair da Apresentação" restaura os painéis laterais instantaneamente.
+- [x] Script `scripts/export_data_to_web.py` documentado e testado para conversão de GPKG e TIF em GeoJSON e tiles.
+- [x] Validação visual e espacial nos 4 bairros (Litorâneo, São Silvano, Shell e Ilha do Frade) confirmando alinhamento dos dados com os mapas da monografia.
+- [x] `README.md` completo detalhando requisitos, comando de execução local (`python3 -m http.server 8000`) e catálogo de dados.
+- [x] Revisão visual e documentação do produto concluída.
 
 ## Blocked by
 

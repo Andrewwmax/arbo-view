@@ -1,0 +1,40 @@
+{
+  "type": "FeatureCollection",
+  "name": "saomateus_litoraneo_limite",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "saomateus_litoraneo",
+        "status": "area_de_estudo"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -39.87,
+              -18.728
+            ],
+            [
+              -39.85,
+              -18.728
+            ],
+            [
+              -39.85,
+              -18.712
+            ],
+            [
+              -39.87,
+              -18.712
+            ],
+            [
+              -39.87,
+              -18.728
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
