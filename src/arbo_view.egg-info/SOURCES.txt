@@ -1,9 +1,0 @@
-LICENSE
-README.md
-pyproject.toml
-src/arbo_view.egg-info/PKG-INFO
-src/arbo_view.egg-info/SOURCES.txt
-src/arbo_view.egg-info/dependency_links.txt
-src/arbo_view.egg-info/requires.txt
-src/arbo_view.egg-info/top_level.txt
-src/scripts/serve.py
