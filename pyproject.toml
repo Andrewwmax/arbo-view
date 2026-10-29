@@ -1,0 +1,17 @@
+[project]
+name = "arbo-view"
+version = "0.1.0"
+description = "Visualizador Geográfico da Monografia de Arborização Urbana"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pytest>=9.2.0",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visualizador Geográfico — Arborização Urbana (ES)</title>
+  
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+  
+  <!-- Estilos da Aplicação -->
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/presentation.css">
+</head>
+<body>
+  <div id="app-container" class="app-layout">
+    
+    <!-- ======================================================== -->
+    <!-- REGIÃO 1: CABEÇALHO SUPERIOR                             -->
+    <!-- ======================================================== -->
+    <header id="app-header" class="header-region">
+      <div class="header-branding">
+        <div class="logo-mark">🌿</div>
+        <div class="title-group">
+          <h1 class="main-title">Arborização Urbana Metropolitana</h1>
+          <span class="sub-title">Visualizador Geográfico da Monografia • Espírito Santo</span>
+        </div>
+      </div>
+
+      <div class="header-controls">
+        <div class="control-item neighborhood-picker">
+          <label for="neighborhood-select" class="control-label">Bairro / Estudo:</label>
+          <select id="neighborhood-select" class="select-input">
+            <option value="vitoria_ilhadofrade">Vitória — Ilha do Frade</option>
+            <option value="linhares_shell">Linhares — Shell</option>
+            <option value="colatina_saosilvano">Colatina — São Silvano</option>
+            <option value="saomateus_litoraneo">São Mateus — Litorâneo</option>
+          </select>
+        </div>
+
+        <div class="control-item presets-group" role="group" aria-label="Presets metodológicos">
+          <span class="control-label">Presets:</span>
+          <button type="button" id="preset-ref" class="btn btn-preset" data-preset="preset_a" title="Preset A: Imagem de Referência e Limites">A: Ref</button>
+          <button type="button" id="preset-veg" class="btn btn-preset" data-preset="preset_b" title="Preset B: Diagnóstico da Vegetação (MSAVI)">B: Veg</button>
+          <button type="button" id="preset-res" class="btn btn-preset" data-preset="preset_c" title="Preset C: Restrições de Infraestrutura">C: Restr</button>
+          <button type="button" id="preset-out" class="btn btn-preset" data-preset="preset_d" title="Preset D: Resultados e Espécies Ideais">D: Final</button>
+        </div>
+
+        <div class="control-item action-buttons">
+          <button type="button" id="btn-reset-view" class="btn btn-secondary" title="Centralizar e reenquadrar a visualização do bairro">
+            <span class="btn-icon">🎯</span> Enquadrar
+          </button>
+          <button type="button" id="btn-presentation-mode" class="btn btn-primary" title="Ativar modo de apresentação em tela limpa">
+            <span class="btn-icon">🖥️</span> Apresentar
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ======================================================== -->
+    <!-- ÁREA DE CONTEÚDO PRINCIPAL (PAINÉIS E MAPA)              -->
+    <!-- ======================================================== -->
+    <main id="app-main" class="main-viewport">
+      
+      <!-- REGIÃO 2: PAINEL ESQUERDO DE CAMADAS -->
+      <aside id="panel-layers" class="sidebar sidebar-left" aria-label="Painel de camadas">
+        <div class="sidebar-header">
+          <h2 class="sidebar-title">Camadas Metodológicas</h2>
+          <button type="button" id="btn-toggle-left-sidebar" class="btn-icon-collapse" title="Recolher painel esquerdo">◀</button>
+        </div>
+        <div class="sidebar-content">
+          <div id="layer-tree" class="layer-tree-container">
+            <!-- Injetado dinamicamente via catalog.js -->
+            <div class="loading-placeholder">
+              <span class="spinner"></span>
+              Carregando catálogo de camadas...
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- REGIÃO 4: MAPA CENTRAL -->
+      <section id="map-section" class="map-viewport" aria-label="Mapa cartográfico">
+        <div id="map" class="map-container"></div>
+        
+        <!-- Elemento de feedback de carregamento sobreposto -->
+        <div id="map-loader" class="map-loader-overlay hidden">
+          <div class="loader-box">
+            <span class="spinner"></span>
+            <span id="map-loader-text">Atualizando dados espaciais...</span>
+          </div>
+        </div>
+
+        <!-- Botão flutuante para reabrir painéis em modo apresentação -->
+        <button type="button" id="btn-exit-presentation" class="btn-floating-exit hidden" title="Sair do modo de apresentação">
+          ✕ Sair da Apresentação
+        </button>
+      </section>
+
+      <!-- REGIÃO 3 & 5: PAINEL DIREITO DE INFORMAÇÕES E LEGENDA -->
+      <aside id="panel-info" class="sidebar sidebar-right" aria-label="Informações e legenda">
+        <div class="sidebar-header">
+          <h2 class="sidebar-title">Contexto & Metodologia</h2>
+          <button type="button" id="btn-toggle-right-sidebar" class="btn-icon-collapse" title="Recolher painel direito">▶</button>
+        </div>
+        
+        <div class="sidebar-content">
+          <!-- Região 3: Informações Metodológicas -->
+          <div id="info-panel" class="info-card-container">
+            <div class="empty-state-info">
+              <div class="empty-icon">ℹ️</div>
+              <p class="empty-title">Nenhuma camada selecionada</p>
+              <p class="empty-desc">Clique em qualquer camada no painel esquerdo para visualizar sua descrição metodológica, fórmula espectral, procedência e critérios de classificação.</p>
+            </div>
+          </div>
+
+          <!-- Região 5: Legenda Dinâmica -->
+          <div class="legend-wrapper">
+            <h3 class="legend-section-title">Legenda Cartográfica</h3>
+            <div id="legend-container" class="legend-content-container">
+              <p class="legend-empty-text">Ative uma camada para exibir sua escala ou símbolos.</p>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <!-- ======================================================== -->
+    <!-- REGIÃO 6: BARRA INFERIOR DE STATUS                       -->
+    <!-- ======================================================== -->
+    <footer id="app-footer" class="footer-region">
+      <div class="footer-left">
+        <span class="footer-item">
+          <strong>Escala:</strong> <span id="scale-indicator">1:5.000 (Aprox.)</span>
+        </span>
+        <span class="footer-separator">•</span>
+        <span class="footer-item">
+          <strong>Coordenadas:</strong> <span id="cursor-coordinates">Lat: -20.3015°, Lon: -40.2882°</span>
+        </span>
+        <span class="footer-separator">•</span>
+        <span class="footer-item">
+          <strong>Zoom:</strong> <span id="zoom-level">16</span>
+        </span>
+      </div>
+
+      <div class="footer-right">
+        <span class="footer-item">
+          <strong>CRS:</strong> <span id="crs-label">WGS 84 (EPSG:4326) / Proj: SIRGAS 2000 UTM 24S</span>
+        </span>
+        <span class="footer-separator">•</span>
+        <span class="footer-item credits">
+          Satélite CBERS-4A (INPE) • Silvicultura: Espécies Arbóreas Brasileiras (Embrapa)
+        </span>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  
+  <!-- Módulos ES6 da Aplicação -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

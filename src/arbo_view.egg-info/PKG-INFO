@@ -1,0 +1,12 @@
+Metadata-Version: 2.4
+Name: arbo-view
+Version: 0.1.0
+Summary: Visualizador Geográfico da Monografia de Arborização Urbana
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: pytest>=9.2.0
+Dynamic: license-file
+
+# arbo-view
+Frontend para Visualizar saídas do projeto arbo-process
