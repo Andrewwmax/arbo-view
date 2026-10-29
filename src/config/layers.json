@@ -320,7 +320,7 @@
       "layers": [
         {
           "id": "metrica_aptidao",
-          "title": "M\u00e9trica Espacial (\u00cdndice de Vegeta\u00e7\u00e3o / Aptid\u00e3o)",
+          "title": "M\u00e9trica Espacial (Aptid\u00e3o MEp)",
           "type": "geojson",
           "url": "data/{neighborhood}/vector/metrica_aptidao.geojson",
           "opacity": 0.95,
@@ -328,16 +328,16 @@
           "pane": "markerVectorPane",
           "legend": {
             "type": "continuous",
-            "min": -0.5,
-            "max": 0.3,
+            "min": 0,
+            "max": 100,
             "gradient": "linear-gradient(to right, #d73027, #fc8d59, #fee08b, #d9ef8b, #91cf60, #1a9850)"
           },
           "metadata": {
-            "objective": "Aferi\u00e7\u00e3o cont\u00ednua do \u00edndice espectral de vegeta\u00e7\u00e3o e pontua\u00e7\u00e3o de aptid\u00e3o.",
+            "objective": "Aferi\u00e7\u00e3o da viabilidade f\u00edsica cont\u00ednua e pontua\u00e7\u00e3o de aptid\u00e3o espacial (MEp).",
             "source": "C\u00e1lculo multivariado no pipeline arbo-process",
-            "method": "Gradiente espectral RdYlGn aplicado sobre o campo 'indice_vegetacao' (MSAVI)",
+            "method": "Gradiente espectral RdYlGn aplicado sobre o \u00edndice MEp (0 a 100)",
             "crs": "WGS 84 (EPSG:4326)",
-            "interpretation": "Vermelho: Solo exposto/antr\u00f3pico ralo (alta prioridade de plantio); Verde: Vegeta\u00e7\u00e3o j\u00e1 consolidada."
+            "interpretation": "0 a 39 (Vermelho/Laranja): Inapto/Baixa aptid\u00e3o; 40 a 69 (Amarelo): Moderada aptid\u00e3o; 70 a 100 (Verde): Alta aptid\u00e3o f\u00edsica para plantio."
           }
         },
         {
