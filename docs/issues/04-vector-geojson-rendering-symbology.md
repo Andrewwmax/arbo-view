@@ -1,6 +1,6 @@
 # Issue 04: Renderização de Camadas Vetoriais GeoJSON e Controle de Simbologia
 
-**Status:** `ready-for-agent`  
+**Status:** `closed`  
 **Tipo:** AFK  
 **Parent:** [.scratch/arbo-view/PRD.md](../PRD.md)
 
@@ -10,16 +10,16 @@ Implementar o pipeline de camadas vetoriais em `js/layers.js`. Suportar carregam
 
 ## Acceptance criteria
 
-- [ ] Carregamento assíncrono via `fetch()` de arquivos GeoJSON em EPSG:4326 com caching em memória no frontend.
-- [ ] Renderização estilizada de:
+- [x] Carregamento assíncrono via `fetch()` de arquivos GeoJSON em EPSG:4326 com caching em memória no frontend.
+- [x] Renderização estilizada de:
   - Calçadas: polígonos com preenchimento cinza-azulado `#cbd5e0` e contorno suave.
   - Postes: círculos vermelhos `#e53e3e` com raio métrico proporcional.
   - Fiação aérea: linhas laranjas `#dd6b20` com distinção de espessura para baixa/média tensão.
   - Redes subterrâneas: linhas azuis `#3182ce`.
   - Covas de plantio candidatas: pontos verdes `#38a169`.
-- [ ] Checkboxes no painel esquerdo adicionam e removem as camadas do mapa sem recarregar a página.
-- [ ] Sliders de opacidade (0% a 100%) alteram em tempo real a transparência dos vetores no mapa.
-- [ ] Testes unitários para a fábrica de camadas vetoriais e aplicação de estilos.
+- [x] Checkboxes no painel esquerdo adicionam e removem as camadas do mapa sem recarregar a página.
+- [x] Sliders de opacidade (0% a 100%) alteram em tempo real a transparência dos vetores no mapa.
+- [x] Testes unitários para a fábrica de camadas vetoriais e aplicação de estilos.
 
 ## Blocked by
 

@@ -6,6 +6,7 @@ import { MapManager } from "./map.js";
 import { ControlsManager } from "./controls.js";
 import { CatalogManager } from "./catalog.js";
 import { PresetsManager } from "./presets.js";
+import { LayerManager } from "./layers.js";
 
 console.log("🌿 arbo-view inicializado com sucesso.");
 
@@ -20,23 +21,49 @@ document.addEventListener("DOMContentLoaded", async () => {
     controlsManager.init();
   }
 
-  // 3. Inicialização e Carga do Catálogo de Camadas
+  // 3. Inicialização do LayerManager (GeoJSON e Rasters)
+  const layerManager = new LayerManager(map);
+
+  // 4. Inicialização e Carga do Catálogo de Camadas
   const catalogManager = new CatalogManager("config/layers.json");
   const presetsManager = new PresetsManager("config/presets.json");
 
   try {
-    await catalogManager.load();
+    const catalogData = await catalogManager.load();
+    if (catalogData && catalogData.groups) {
+      layerManager.registerCatalog(catalogData.groups);
+    }
     catalogManager.render();
   } catch (err) {
     console.error("Falha ao inicializar catálogo:", err);
   }
 
-  // 4. Inicialização dos Presets
+  // 5. Conexão de Eventos do Catálogo ao LayerManager
+  catalogManager.on("layerToggle", async (layerId, visible, layerConfig) => {
+    await layerManager.toggleLayer(layerId, visible, layerConfig);
+  });
+
+  catalogManager.on("layerOpacity", (layerId, opacity, layerConfig) => {
+    layerManager.setLayerOpacity(layerId, opacity);
+  });
+
+  // 6. Carregar camadas configuradas inicialmente como visible: true
+  if (catalogManager.catalogData && catalogManager.catalogData.groups) {
+    for (const group of catalogManager.catalogData.groups) {
+      for (const layer of group.layers) {
+        if (layer.visible && layer.type === "geojson") {
+          await layerManager.addLayer(layer);
+        }
+      }
+    }
+  }
+
+  // 7. Inicialização dos Presets
   await presetsManager.load();
-  presetsManager.init((activeLayerIds, preset) => {
+  presetsManager.init(async (activeLayerIds, preset) => {
     console.log(`Aplicando ${preset.title}:`, activeLayerIds);
-    // Atualizar checkboxes no DOM
-    document.querySelectorAll(".layer-checkbox").forEach(chk => {
+    // Atualizar checkboxes no DOM e sincronizar com LayerManager
+    document.querySelectorAll(".layer-checkbox").forEach(async (chk) => {
       const layerId = chk.id.replace("chk-", "");
       const shouldBeActive = activeLayerIds.includes(layerId);
       chk.checked = shouldBeActive;
@@ -44,10 +71,11 @@ document.addEventListener("DOMContentLoaded", async () => {
       if (item) {
         item.classList.toggle("active", shouldBeActive);
       }
+      await layerManager.toggleLayer(layerId, shouldBeActive);
     });
   });
 
-  // 5. Seletores e Elementos da Interface
+  // 8. Seletores e Elementos da Interface
   const neighborhoodSelect = document.getElementById("neighborhood-select");
   const btnReset = document.getElementById("btn-reset-view");
   const btnPresent = document.getElementById("btn-presentation-mode");
@@ -59,8 +87,10 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   // Seletor de Bairros
   if (neighborhoodSelect) {
-    neighborhoodSelect.addEventListener("change", (e) => {
-      mapManager.setNeighborhood(e.target.value);
+    neighborhoodSelect.addEventListener("change", async (e) => {
+      const newNeighborhood = e.target.value;
+      mapManager.setNeighborhood(newNeighborhood);
+      await layerManager.setNeighborhood(newNeighborhood);
     });
   }
 
