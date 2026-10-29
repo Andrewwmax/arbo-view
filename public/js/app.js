@@ -4,21 +4,50 @@
 
 import { MapManager } from "./map.js";
 import { ControlsManager } from "./controls.js";
+import { CatalogManager } from "./catalog.js";
+import { PresetsManager } from "./presets.js";
 
 console.log("🌿 arbo-view inicializado com sucesso.");
 
-document.addEventListener("DOMContentLoaded", () => {
-  // Inicialização do Gerenciador de Mapa
+document.addEventListener("DOMContentLoaded", async () => {
+  // 1. Inicialização do Gerenciador de Mapa
   const mapManager = new MapManager("map");
   const map = mapManager.init("vitoria_ilhadofrade");
 
-  // Inicialização dos Controles e Barra Inferior
+  // 2. Inicialização dos Controles e Barra Inferior
   if (map) {
     const controlsManager = new ControlsManager(map);
     controlsManager.init();
   }
 
-  // Seletores e Elementos da Interface
+  // 3. Inicialização e Carga do Catálogo de Camadas
+  const catalogManager = new CatalogManager("config/layers.json");
+  const presetsManager = new PresetsManager("config/presets.json");
+
+  try {
+    await catalogManager.load();
+    catalogManager.render();
+  } catch (err) {
+    console.error("Falha ao inicializar catálogo:", err);
+  }
+
+  // 4. Inicialização dos Presets
+  await presetsManager.load();
+  presetsManager.init((activeLayerIds, preset) => {
+    console.log(`Aplicando ${preset.title}:`, activeLayerIds);
+    // Atualizar checkboxes no DOM
+    document.querySelectorAll(".layer-checkbox").forEach(chk => {
+      const layerId = chk.id.replace("chk-", "");
+      const shouldBeActive = activeLayerIds.includes(layerId);
+      chk.checked = shouldBeActive;
+      const item = chk.closest(".layer-item");
+      if (item) {
+        item.classList.toggle("active", shouldBeActive);
+      }
+    });
+  });
+
+  // 5. Seletores e Elementos da Interface
   const neighborhoodSelect = document.getElementById("neighborhood-select");
   const btnReset = document.getElementById("btn-reset-view");
   const btnPresent = document.getElementById("btn-presentation-mode");

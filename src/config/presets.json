@@ -1,0 +1,53 @@
+{
+  "presets": [
+    {
+      "id": "preset_a",
+      "button_id": "preset-ref",
+      "title": "Preset A: Imagem de Referência",
+      "description": "Exibe apenas a imagem de satélite CBERS-4A e o limite do bairro.",
+      "active_layers": [
+        "satelite_rgb",
+        "limite_bairro"
+      ]
+    },
+    {
+      "id": "preset_b",
+      "button_id": "preset-veg",
+      "title": "Preset B: Diagnóstico da Vegetação",
+      "description": "Ativa o índice espectral MSAVI e a máscara de dossel existente.",
+      "active_layers": [
+        "satelite_rgb",
+        "limite_bairro",
+        "msavi_raster",
+        "mascara_dosser"
+      ]
+    },
+    {
+      "id": "preset_c",
+      "button_id": "preset-res",
+      "title": "Preset C: Restrições de Infraestrutura",
+      "description": "Mostra calçadas, postes, rede elétrica e buffers de exclusão.",
+      "active_layers": [
+        "satelite_rgb",
+        "limite_bairro",
+        "calcadas",
+        "postes",
+        "fiacao_aerea",
+        "buffers_exclusao"
+      ]
+    },
+    {
+      "id": "preset_d",
+      "button_id": "preset-out",
+      "title": "Preset D: Resultados e Espécies Ideais",
+      "description": "Apresenta o mapa de aptidão MEp e os pontos finais de plantio com espécies recomendadas.",
+      "active_layers": [
+        "satelite_rgb",
+        "limite_bairro",
+        "calcadas",
+        "metrica_aptidao",
+        "especies_selecionadas"
+      ]
+    }
+  ]
+}
