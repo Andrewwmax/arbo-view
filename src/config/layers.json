@@ -86,7 +86,7 @@
           "id": "satelite_rgb",
           "title": "Composi\u00e7\u00e3o CBERS-4A (RGB 2m)",
           "type": "raster",
-          "url": "data/{neighborhood}/raster/cbers_rgb.tif",
+          "url": "data/{neighborhood}/raster/cbers_rgb.png",
           "opacity": 1.0,
           "visible": true,
           "pane": "baseImagePane",
