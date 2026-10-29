@@ -1,0 +1,78 @@
+{
+  "colatina_saosilvano": {
+    "id": "colatina_saosilvano",
+    "name": "Colatina \u2014 S\u00e3o Silvano",
+    "center": [
+      -19.520075,
+      -40.639573
+    ],
+    "zoom": 16,
+    "bounds": [
+      [
+        -19.524913,
+        -40.644529
+      ],
+      [
+        -19.515237,
+        -40.634616
+      ]
+    ]
+  },
+  "linhares_shell": {
+    "id": "linhares_shell",
+    "name": "Linhares \u2014 Shell",
+    "center": [
+      -19.390169,
+      -40.063241
+    ],
+    "zoom": 16,
+    "bounds": [
+      [
+        -19.396983,
+        -40.067594
+      ],
+      [
+        -19.383354,
+        -40.058888
+      ]
+    ]
+  },
+  "saomateus_litoraneo": {
+    "id": "saomateus_litoraneo",
+    "name": "S\u00e3o Mateus \u2014 Litor\u00e2neo",
+    "center": [
+      -18.683195,
+      -39.862623
+    ],
+    "zoom": 16,
+    "bounds": [
+      [
+        -18.68941,
+        -39.866601
+      ],
+      [
+        -18.67698,
+        -39.858645
+      ]
+    ]
+  },
+  "vitoria_ilhadofrade": {
+    "id": "vitoria_ilhadofrade",
+    "name": "Vit\u00f3ria \u2014 Ilha do Frade",
+    "center": [
+      -20.301829,
+      -40.282579
+    ],
+    "zoom": 16,
+    "bounds": [
+      [
+        -20.304987,
+        -40.288876
+      ],
+      [
+        -20.298671,
+        -40.276283
+      ]
+    ]
+  }
+}

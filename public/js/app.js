@@ -45,6 +45,14 @@ document.addEventListener("DOMContentLoaded", async () => {
   try {
     const catalogData = await catalogManager.load();
     if (catalogData) {
+      if (catalogData.neighborhoods) {
+        // Mapear array de bairros para dicionário com ID
+        const boundsDict = {};
+        catalogData.neighborhoods.forEach((n) => {
+          boundsDict[n.id] = n;
+        });
+        mapManager.updateNeighborhoodsData(boundsDict);
+      }
       layerManager.registerCatalog(catalogData.groups, catalogData.neighborhoods);
     }
     catalogManager.render();

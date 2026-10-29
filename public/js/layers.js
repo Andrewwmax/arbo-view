@@ -35,6 +35,9 @@ export class LayerManager {
     // Metadados dos bairros (limites geográficos para ImageOverlay): { neighborhoodId: { bounds, center, zoom } }
     this.neighborhoods = new Map();
 
+    // Cache de metadados de rasters: { neighborhoodId: { layerId: bounds } }
+    this.rasterMetadata = new Map();
+
     // Callbacks para eventos de inspeção / clique
     this.onFeatureClickCallbacks = [];
   }
@@ -153,11 +156,33 @@ export class LayerManager {
   }
 
   /**
+   * Obtém metadados de raster para o bairro atual (se disponíveis)
+   */
+  async getRasterBounds(layerId) {
+    if (!this.rasterMetadata.has(this.currentNeighborhood)) {
+      try {
+        const metaUrl = `data/${this.currentNeighborhood}/raster/metadata.json`;
+        const res = await fetch(metaUrl);
+        if (res.ok) {
+          const meta = await res.json();
+          this.rasterMetadata.set(this.currentNeighborhood, meta);
+        } else {
+          this.rasterMetadata.set(this.currentNeighborhood, {});
+        }
+      } catch (e) {
+        this.rasterMetadata.set(this.currentNeighborhood, {});
+      }
+    }
+    const meta = this.rasterMetadata.get(this.currentNeighborhood) || {};
+    return meta[layerId] || null;
+  }
+
+  /**
    * Cria uma camada Raster (L.imageOverlay ou L.tileLayer)
    * @param {Object} layerConfig 
-   * @returns {L.Layer}
+   * @returns {Promise<L.Layer>}
    */
-  createRasterLayer(layerConfig) {
+  async createRasterLayer(layerConfig) {
     const paneName = layerConfig.pane || (layerConfig.id === "satelite_rgb" ? "baseImagePane" : "rasterOverlayPane");
     const initialOpacity = layerConfig.opacity !== undefined ? layerConfig.opacity : 1.0;
     const resolvedUrl = this.resolveUrl(layerConfig.url);
@@ -176,7 +201,9 @@ export class LayerManager {
     }
 
     // Se for imagem estática georreferenciada (L.imageOverlay)
-    const bounds = layerConfig.bounds || this.getCurrentBounds();
+    // Tenta primeiro os limites exatos do raster via metadata.json, senão limites da camada ou do bairro
+    const exactBounds = await this.getRasterBounds(layerConfig.id);
+    const bounds = exactBounds || layerConfig.bounds || this.getCurrentBounds();
     const imageOverlay = L.imageOverlay(resolvedUrl, bounds, {
       pane: paneName,
       opacity: initialOpacity,
@@ -328,7 +355,7 @@ export class LayerManager {
         this.activeLayers.set(layerId, leafletLayer);
         return leafletLayer;
       } else if (layerConfig.type === "raster") {
-        const rasterLayer = this.createRasterLayer(layerConfig);
+        const rasterLayer = await this.createRasterLayer(layerConfig);
         rasterLayer.addTo(this.map);
         this.activeLayers.set(layerId, rasterLayer);
         return rasterLayer;

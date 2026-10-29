@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-convert_gpkg_to_geojson.py — Conversor e Sincronizador de Vetores (GPKG -> GeoJSON) e Rasters (TIF -> PNG)
+convert_gpkg_to_geojson.py — Conversor e Sincronizador de Vetores (GPKG -> GeoJSON) e Rasters (TIF -> PNG WGS84)
 
 1. Vetores:
    - Inputs: 03_Dados_e_Bases/{neighborhood}
@@ -14,9 +14,10 @@ convert_gpkg_to_geojson.py — Conversor e Sincronizador de Vetores (GPKG -> Geo
      - Espécies Selecionadas
    - Exporta para: public/data/{neighborhood}/vector/
 
-2. Rasters:
-   - Sincroniza e converte TIFs (MSAVI, Prioridade Térmica, RGB) para PNG georreferenciado
-     em public/data/{neighborhood}/raster/ (cbers_rgb.png, msavi.png, prioridade.png).
+2. Rasters & Bounds Dinâmicos:
+   - Extrai bounds e centróide reais da camada de limite do bairro (bairro_limite.geojson).
+   - Reprojeta e converte TIFs originais para PNG WGS84 mantendo referência cartográfica milimétrica
+     e exportando metadados de bounds exatos em public/data/{neighborhood}/raster/metadata.json.
 """
 
 import sys
@@ -35,6 +36,7 @@ except ImportError:
 
 try:
     import rasterio
+    from rasterio.warp import calculate_default_transform, reproject, Resampling
     from PIL import Image
     import matplotlib.cm as cm
     RASTER_SUPPORT = True
@@ -173,83 +175,111 @@ def convert_single_gpkg(gpkg_path: Path, output_geojson_path: Path, layer_id: st
         print(f"  [ERRO] Falha ao converter {gpkg_path.name}: {e}")
         return False
 
-def convert_geotiff_to_png(tif_path: Path, output_png_path: Path, colormap_name: str = "viridis", is_rgb: bool = False):
-    """Converte um GeoTIFF em PNG otimizado com transparência para o arbo-view."""
+def convert_geotiff_to_wgs84_png(tif_path: Path, output_png_path: Path, colormap_name: str = "YlGn", is_rgb: bool = False):
+    """
+    Reprojeta o GeoTIFF para EPSG:4326 preservando referência geográfica milimétrica
+    e gera PNG com canal alfa transparente. Retorna os bounds exatos [[latMin, lonMin], [latMax, lonMax]].
+    """
     if not RASTER_SUPPORT or not tif_path or not tif_path.exists():
-        return False
+        return None
 
     try:
         output_png_path.parent.mkdir(parents=True, exist_ok=True)
         with rasterio.open(tif_path) as src:
+            transform, width, height = calculate_default_transform(
+                src.crs, "EPSG:4326", src.width, src.height, *src.bounds
+            )
+            left, bottom, right, top = rasterio.transform.array_bounds(height, width, transform)
+            exact_bounds = [[round(bottom, 6), round(left, 6)], [round(top, 6), round(right, 6)]]
+
             if is_rgb or src.count >= 3:
-                # Composição RGB colorida
-                r = src.read(1)
-                g = src.read(2)
-                b = src.read(3)
-                alpha = np.where((r == 0) & (g == 0) & (b == 0), 0, 255).astype(np.uint8)
+                dest_bands = []
+                for b_idx in [1, 2, 3]:
+                    dest_b = np.zeros((height, width), dtype=np.float32)
+                    reproject(
+                        source=rasterio.band(src, b_idx),
+                        destination=dest_b,
+                        src_transform=src.transform,
+                        src_crs=src.crs,
+                        dst_transform=transform,
+                        dst_crs="EPSG:4326",
+                        resampling=Resampling.bilinear,
+                        src_nodata=src.nodata,
+                        dst_nodata=0
+                    )
+                    dest_bands.append(dest_b)
                 
-                # Normalização linear 2%-98%
-                def norm_band(band):
-                    valid = band[band > 0]
-                    if len(valid) == 0: return np.zeros_like(band, dtype=np.uint8)
+                r, g, b = dest_bands
+                alpha = np.where((r <= 0) & (g <= 0) & (b <= 0), 0, 255).astype(np.uint8)
+                def norm(arr):
+                    valid = arr[arr > 0]
+                    if len(valid) == 0: return np.zeros_like(arr, dtype=np.uint8)
                     p2, p98 = np.percentile(valid, 2), np.percentile(valid, 98)
-                    scaled = np.clip((band - p2) / (p98 - p2 + 1e-6), 0, 1)
-                    return (scaled * 255).astype(np.uint8)
-
-                rgba = np.dstack([norm_band(r), norm_band(g), norm_band(b), alpha])
-                img = Image.fromarray(rgba, mode="RGBA")
-                img.save(output_png_path)
+                    return (np.clip((arr - p2) / (p98 - p2 + 1e-6), 0, 1) * 255).astype(np.uint8)
+                rgba = np.dstack([norm(r), norm(g), norm(b), alpha])
+                Image.fromarray(rgba, mode="RGBA").save(output_png_path)
             else:
-                # Índice de banda única (MSAVI / Prioridade)
-                data = src.read(1)
-                nodata = src.nodata
-                mask = (data == nodata) | np.isnan(data) if nodata is not None else np.isnan(data)
-                
-                valid = data[~mask]
+                dest = np.zeros((height, width), dtype=np.float32)
+                reproject(
+                    source=rasterio.band(src, 1),
+                    destination=dest,
+                    src_transform=src.transform,
+                    src_crs=src.crs,
+                    dst_transform=transform,
+                    dst_crs="EPSG:4326",
+                    resampling=Resampling.bilinear,
+                    src_nodata=src.nodata,
+                    dst_nodata=np.nan
+                )
+                mask = np.isnan(dest) | (dest == -9999.0) | (dest <= -900)
+                valid = dest[~mask]
                 if len(valid) == 0:
-                    return False
+                    return exact_bounds
                 
-                vmin, vmax = np.percentile(valid, 2), np.percentile(valid, 98)
-                norm = np.clip((data - vmin) / (vmax - vmin + 1e-6), 0, 1)
+                p2, p98 = np.percentile(valid, 2), np.percentile(valid, 98)
+                norm_arr = np.clip((dest - p2) / (p98 - p2 + 1e-6), 0, 1)
                 
-                cmap = cm.get_cmap(colormap_name)
-                colored = cmap(norm)
-                colored[mask, 3] = 0.0 # Transparência total onde não houver dado
-                
-                uint8_img = (colored * 255).astype(np.uint8)
-                img = Image.fromarray(uint8_img, mode="RGBA")
-                img.save(output_png_path)
+                if colormap_name == "gray":
+                    uint8_gray = (norm_arr * 255).astype(np.uint8)
+                    alpha = np.where(mask, 0, 255).astype(np.uint8)
+                    rgba = np.dstack([uint8_gray, uint8_gray, uint8_gray, alpha])
+                    Image.fromarray(rgba, mode="RGBA").save(output_png_path)
+                else:
+                    cmap = cm.get_cmap(colormap_name)
+                    colored = cmap(norm_arr)
+                    colored[mask, 3] = 0.0
+                    Image.fromarray((colored * 255).astype(np.uint8), mode="RGBA").save(output_png_path)
 
-        print(f"  ✓ Raster exportado: {tif_path.name} -> {output_png_path.name}")
-        return True
+            print(f"  ✓ Raster reprojetado WGS84: {tif_path.name} -> {output_png_path.name}")
+            return exact_bounds
     except Exception as e:
         print(f"  [ERRO RASTER] Falha ao converter {tif_path.name}: {e}")
-        return False
+        return None
 
-def sync_rasters(neighborhood: str):
-    """Sincroniza e converte os rasters de cada bairro (RGB e MSAVI)."""
+def sync_rasters(neighborhood: str) -> dict:
+    """Sincroniza os rasters (RGB e MSAVI) e salva metadados de bounds geográficos exatos."""
     target_raster_dir = PUBLIC_DATA_DIR / neighborhood / "raster"
     target_raster_dir.mkdir(parents=True, exist_ok=True)
     latest_out = find_latest_output_dir(neighborhood)
     in_dir = INPUT_BASE_DIR / neighborhood
+    bounds_info = {}
 
-    # 1. MSAVI (procura primeiro em data/{neighborhood}/raster/*.tif, depois em Outputs/ e 03_Dados_e_Bases)
+    # 1. MSAVI
     msavi_tif = find_first_existing([
-        target_raster_dir / f"COL_PAN_CBERS_4A_WPM_20260611_196_138_L4_MSAVI.tif",
+        target_raster_dir / "COL_PAN_CBERS_4A_WPM_20260611_196_138_L4_MSAVI.tif",
         target_raster_dir / "msavi_mascarado_colatina_saosilvano.tif",
         latest_out / "01_Pixels_Vagos" / f"msavi_mascarado_{neighborhood}.tif" if latest_out else None,
         in_dir / f"{neighborhood[:3].upper()}_PAN_CBERS_4A_WPM_20260207_195_136_L4_MSAVI.tif"
     ])
-    
-    # Se não encontrou específico, tentar glob
     if not msavi_tif:
         tifs = list(target_raster_dir.glob("*MSAVI*.tif")) or list(target_raster_dir.glob("*msavi*.tif"))
         if tifs: msavi_tif = tifs[0]
 
     if msavi_tif:
-        convert_geotiff_to_png(msavi_tif, target_raster_dir / "msavi.png", colormap_name="YlGn")
+        b = convert_geotiff_to_wgs84_png(msavi_tif, target_raster_dir / "msavi.png", colormap_name="YlGn")
+        if b: bounds_info["msavi_raster"] = b
 
-    # 2. Imagem de Satélite RGB / Pancromática
+    # 2. Imagem de Satélite RGB
     rgb_tif = find_first_existing([
         in_dir / "raster" / "COL_PAN_CBERS_4A_WPM_20260611_196_138_L4.tif",
         in_dir / f"VIX_PAN_CBERS_4A_WPM_20240502_195_139_L4.tif",
@@ -257,10 +287,81 @@ def sync_rasters(neighborhood: str):
         in_dir / f"SM_PAN_CBERS_4A_WPM_20240502_195_137_L4.tif"
     ])
     if rgb_tif:
-        convert_geotiff_to_png(rgb_tif, target_raster_dir / "cbers_rgb.png", colormap_name="gray", is_rgb=False)
+        b = convert_geotiff_to_wgs84_png(rgb_tif, target_raster_dir / "cbers_rgb.png", colormap_name="gray", is_rgb=False)
+        if b: bounds_info["satelite_rgb"] = b
+
+    # Salvar bounds específicos em metadata.json
+    meta_path = target_raster_dir / "metadata.json"
+    with open(meta_path, "w", encoding="utf-8") as f:
+        json.dump(bounds_info, f, indent=2)
+
+    return bounds_info
+
+def compute_neighborhood_bounds_from_limits():
+    """Calcula centróide e bounds dinâmicos a partir de bairro_limite.geojson de cada bairro."""
+    neighborhood_meta = {}
+    name_map = {
+        "colatina_saosilvano": "Colatina — São Silvano",
+        "linhares_shell": "Linhares — Shell",
+        "saomateus_litoraneo": "São Mateus — Litorâneo",
+        "vitoria_ilhadofrade": "Vitória — Ilha do Frade"
+    }
+
+    for n in NEIGHBORHOODS:
+        limite_path = PUBLIC_DATA_DIR / n / "vector/bairro_limite.geojson"
+        if limite_path.exists():
+            with open(limite_path, "r", encoding="utf-8") as f:
+                data = json.load(f)
+                coords = []
+                for feat in data.get("features", []):
+                    geom = feat.get("geometry", {})
+                    def extract(c):
+                        if isinstance(c[0], (int, float)): coords.append(c)
+                        else:
+                            for sub in c: extract(sub)
+                    if geom and "coordinates" in geom:
+                        extract(geom["coordinates"])
+                if coords:
+                    lons = [c[0] for c in coords]
+                    lats = [c[1] for c in coords]
+                    min_lat, max_lat = min(lats), max(lats)
+                    min_lon, max_lon = min(lons), max(lons)
+                    center_lat = (min_lat + max_lat) / 2
+                    center_lon = (min_lon + max_lon) / 2
+                    neighborhood_meta[n] = {
+                        "id": n,
+                        "name": name_map.get(n, n),
+                        "center": [round(center_lat, 6), round(center_lon, 6)],
+                        "zoom": 16,
+                        "bounds": [[round(min_lat, 6), round(min_lon, 6)], [round(max_lat, 6), round(max_lon, 6)]]
+                    }
+
+    # Salvar em public/config/neighborhood_bounds.json
+    out_file = REPO_ROOT / "public" / "config" / "neighborhood_bounds.json"
+    out_file.parent.mkdir(parents=True, exist_ok=True)
+    with open(out_file, "w", encoding="utf-8") as f:
+        json.dump(neighborhood_meta, f, indent=2)
+
+    # Também atualizar layers.json para manter sincronizado
+    layers_json_path = REPO_ROOT / "public" / "config" / "layers.json"
+    if layers_json_path.exists():
+        with open(layers_json_path, "r", encoding="utf-8") as f:
+            layers_data = json.load(f)
+        
+        layers_data["neighborhoods"] = list(neighborhood_meta.values())
+        with open(layers_json_path, "w", encoding="utf-8") as f:
+            json.dump(layers_data, f, indent=2)
+        
+        # Sincronizar em src/config/layers.json
+        src_layers_json = REPO_ROOT / "src" / "config" / "layers.json"
+        if src_layers_json.parent.exists():
+            with open(src_layers_json, "w", encoding="utf-8") as f:
+                json.dump(layers_data, f, indent=2)
+
+    print(f"✓ Bounds dinâmicos calculados a partir dos limites para os {len(neighborhood_meta)} bairros.")
 
 def run_conversion():
-    """Itera sobre todos os bairros e realiza a conversão de vetores e rasters."""
+    """Itera sobre todos os bairros e realiza a conversão de vetores, rasters e bounds dinâmicos."""
     print("=" * 72)
     print("🔄 Sincronização Automática: GPKGs (Vetores) e TIFs (Rasters) -> arbo-view")
     print(f"📁 Diretório de Inputs: {INPUT_BASE_DIR.relative_to(MOMENTUM_ROOT)}")
@@ -297,8 +398,11 @@ def run_conversion():
             else:
                 print(f"  [PULADO] Nenhuma fonte GPKG disponível para '{layer_id}'")
 
-        # Sincronizar também os rasters do bairro
+        # Sincronizar também os rasters do bairro com bounds WGS84 milimétricos
         sync_rasters(neighborhood)
+
+    # Calcular dinamicamente centróide e bounds dos limites do bairro
+    compute_neighborhood_bounds_from_limits()
 
     print("\n" + "=" * 72)
     print(f"✅ Sincronização concluída com sucesso! Total de {total_vector_converted} camadas vetoriais e rasters atualizados.")
