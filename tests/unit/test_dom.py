@@ -8,6 +8,7 @@ import pytest
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
+
 @pytest.fixture
 def index_html_content():
     path = os.path.join(BASE_DIR, "public", "index.html")
@@ -15,9 +16,11 @@ def index_html_content():
     with open(path, "r", encoding="utf-8") as f:
         return f.read()
 
+
 def test_html5_doctype_and_language(index_html_content):
     assert "<!DOCTYPE html>" in index_html_content
     assert '<html lang="pt-BR">' in index_html_content
+
 
 def test_six_regions_present_in_dom(index_html_content):
     # Região 1: Cabeçalho
@@ -47,17 +50,19 @@ def test_six_regions_present_in_dom(index_html_content):
     assert 'id="zoom-level"' in index_html_content
     assert 'id="crs-label"' in index_html_content
 
+
 def test_css_files_exist():
     styles_path = os.path.join(BASE_DIR, "public", "css", "styles.css")
     pres_path = os.path.join(BASE_DIR, "public", "css", "presentation.css")
     assert os.path.isfile(styles_path), "public/css/styles.css ausente"
     assert os.path.isfile(pres_path), "public/css/presentation.css ausente"
-    
+
     with open(styles_path, "r", encoding="utf-8") as f:
         content = f.read()
         assert "--sidebar-left-width" in content
         assert "--sidebar-right-width" in content
         assert ".app-layout" in content
+
 
 def test_serve_script_exists():
     serve_path = os.path.join(BASE_DIR, "src", "scripts", "serve.py")
@@ -66,4 +71,3 @@ def test_serve_script_exists():
         content = f.read()
         assert "SimpleHTTPRequestHandler" in content
         assert "DEFAULT_PORT" in content
-

@@ -10,6 +10,7 @@ import pytest
 
 REPO_ROOT = Path(__file__).resolve().parent.parent.parent
 
+
 def test_info_js_exists_and_implements_panel():
     """info.js deve existir e conter a classe InfoPanelManager com os métodos necessários."""
     info_js = REPO_ROOT / "public" / "js" / "info.js"
@@ -21,6 +22,7 @@ def test_info_js_exists_and_implements_panel():
     assert "renderLayerInfo" in content
     assert "formatMethod" in content
     assert "Qi et al." in content
+
 
 def test_layers_catalog_contains_methodological_fields_for_msavi():
     """layers.json deve conter os campos objective, source, method, interpretation e citação Qi et al. 1994 no MSAVI."""

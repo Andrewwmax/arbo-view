@@ -1,158 +1,2590 @@
 {
-"type": "FeatureCollection",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.288708161188218, -20.302822574228689 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.287318738966469, -20.30277750868434 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.28615063802328, -20.302745441711082 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.284973265254003, -20.301659092321049 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.284950438183934, -20.301666397293907 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.284907422956337, -20.304496724031743 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.284893389691902, -20.304548505214591 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.284853354992215, -20.301935890692743 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.284836532645521, -20.301904935030116 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.284814310182853, -20.302182913426911 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.284825218503357, -20.304283116324438 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.284820757679228, -20.304229935048138 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.284789719139582, -20.302231790686328 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.284803373216128, -20.304270176492036 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.284801353328774, -20.304245888140947 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.28478881551937, -20.303875288907005 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.284772896769631, -20.302200835019665 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.28477413909674, -20.303431163379308 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.284775348964786, -20.303821631668029 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.284752113218737, -20.303477582450419 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.284745929557161, -20.303424504160343 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.284729876939529, -20.303115366245439 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.284723693307356, -20.303062287951271 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.284710278710897, -20.302910423763265 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.284517471446314, -20.302766833113509 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.284093425043366, -20.30146516189177 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.284006886374925, -20.302851349875517 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.283953210478394, -20.301881242227399 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.283947281278678, -20.30189384388413 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.28393654334262, -20.302159541214074 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.283922167510219, -20.302146546450043 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.283896519129158, -20.302194979621902 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.283875485244032, -20.304104425168514 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.283874231573407, -20.304080131177781 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.283849722486337, -20.302419562814499 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.283855597543891, -20.304119839628093 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.283852859967716, -20.304066555320972 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.283823947252486, -20.303312374736262 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.283820836493149, -20.303666916965831 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.283812344384607, -20.302915477609968 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.283807879812969, -20.303105779964 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.283801575443164, -20.303340094526259 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.283798837915299, -20.303286810211947 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.283797817791729, -20.304313243507405 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.283525929230329, -20.302905562498903 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.283403220410378, -20.302424735181543 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.283342582379802, -20.30058581616078 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.283313297329876, -20.300832134698865 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.283309539749268, -20.300829361511465 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.283224032581195, -20.30293442872415 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.283208395565694, -20.301222297190783 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.283172901002246, -20.301261225732951 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.283076591056926, -20.301590070252079 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.283055348368592, -20.301580468574677 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.283008723410198, -20.301907412899265 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.282992790026313, -20.30187970299772 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.282990122690975, -20.302974270000821 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.282977316218641, -20.301931042888739 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.28289988007559, -20.30217961163558 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.282858769518072, -20.304292303646527 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.282854883170479, -20.304239027730869 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.282810974554152, -20.30394247117199 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.282806514431677, -20.303889289804744 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.282785105150701, -20.303917634844399 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.282779943374386, -20.303662986014459 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.282775483276239, -20.303609804643749 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.282754074024737, -20.303638149678733 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.282748894202065, -20.303288275795893 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.282722913540724, -20.303261542991567 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.282449379096448, -20.300361347584687 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.282444916516063, -20.300133345711014 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.282433510503971, -20.300329842587672 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.282419284440003, -20.300381534682423 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.282370875228033, -20.300701264279091 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.282321876464486, -20.300728365865808 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.282307650334516, -20.300780057953133 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.282236012060395, -20.301104836425406 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.282236357851239, -20.303578159353627 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.282223346612845, -20.303579700235261 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.282182181124256, -20.301208045136409 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.282171498663601, -20.301259801598324 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.282168094500207, -20.301672258304652 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.282155412603601, -20.302458365707427 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.282098155492349, -20.30220355635791 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.282090853655099, -20.301537485131799 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.282086341173461, -20.301536072645977 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.282070670935795, -20.302156958228981 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.282062611854641, -20.302166774691251 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.281988863523935, -20.303806019564568 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.28194658403531, -20.30378862139062 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.281932343691238, -20.303803723228025 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.28169104250464, -20.30373691778264 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.281686749728081, -20.303738936847058 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.281546750634448, -20.301412094150972 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.281454959114683, -20.300276749106317 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.281392645173533, -20.300489610046963 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.28138923753837, -20.300436240197524 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.281373763308117, -20.300487579975716 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.281358658735485, -20.300455798238712 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.281347959338781, -20.301774484094153 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.281327396473714, -20.301824234888119 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.281272159783008, -20.300848535458552 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.281270493081834, -20.30082054023659 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.281272579481254, -20.303518994698813 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.281255185921914, -20.302091376151523 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.281242945004486, -20.30205848929214 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.281203544599073, -20.301133629349085 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.281209142073401, -20.302081955824356 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.281188070251218, -20.301184969113873 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.281140124471264, -20.302329829863339 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.281089036988085, -20.301311275754294 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.281096898671933, -20.302360322040908 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.281028964236398, -20.30256527351693 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.280976701116266, -20.302544876385589 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.280936833991113, -20.303379698983132 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.280916598613253, -20.303387797596251 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.28088503973477, -20.303358123901596 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.280516813856352, -20.301143263069424 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.280441028718563, -20.301418380717251 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.280423346480227, -20.301469104153988 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.280297140968543, -20.301831504014665 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.280280240496012, -20.301021941873795 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.280283468368118, -20.30179916962998 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.279674068461098, -20.300906033615071 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.279620117320576, -20.300889894672185 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.279470913747396, -20.301005816030141 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.278861815068801, -20.301139915341498 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.278797641037613, -20.301313307650496 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.278755714783927, -20.301443803441611 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.278736399661533, -20.301493996584981 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.27856568737586, -20.3005063099707 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.278557523488779, -20.300515042885898 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.278320413769301, -20.300444768670189 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.278318199010798, -20.300489958153019 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.278284396436355, -20.300466805273736 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.278282425090737, -20.300448298616491 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.278279828904012, -20.300482016865384 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.278276469522083, -20.300457738162851 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.278076288247973, -20.300418092427268 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.277685183566092, -20.300463411017127 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.277597531401213, -20.300413095395495 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.277494338383249, -20.300511242339578 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.277114073599442, -20.299682828460213 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.277089518699661, -20.299946639163814 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.277041349924552, -20.30123153924206 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.277026966889309, -20.300528385926995 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.277029214338505, -20.300895990023971 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.277022475115082, -20.300260811931718 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.276996589184414, -20.30009358846587 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.276993372518241, -20.299993236805687 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.276991211238879, -20.299939857703396 ] } },
-{ "type": "Feature", "properties": { "cod_id": "12065260", "tip_pn": "POS", "fid_2": 1.0, "nome": "ILHA DO FRADE", "regiaoadmi": "V - Praia do Canto", "caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF", "objectid": 46.0, "codbairro": 26.0, "codgeo": 26.0, "shapestar": 359005.85979791998, "shapestle": 5118.2320983114087 }, "geometry": { "type": "Point", "coordinates": [ -40.276968549858715, -20.299967398082902 ] } }
-]
+	"type": "FeatureCollection",
+	"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+	"features": [
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.288708161188218, -20.302822574228689] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.287318738966469, -20.30277750868434] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.28615063802328, -20.302745441711082] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.284973265254003, -20.301659092321049] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.284950438183934, -20.301666397293907] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.284907422956337, -20.304496724031743] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.284893389691902, -20.304548505214591] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.284853354992215, -20.301935890692743] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.284836532645521, -20.301904935030116] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.284814310182853, -20.302182913426911] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.284825218503357, -20.304283116324438] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.284820757679228, -20.304229935048138] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.284789719139582, -20.302231790686328] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.284803373216128, -20.304270176492036] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.284801353328774, -20.304245888140947] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.28478881551937, -20.303875288907005] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.284772896769631, -20.302200835019665] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.28477413909674, -20.303431163379308] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.284775348964786, -20.303821631668029] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.284752113218737, -20.303477582450419] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.284745929557161, -20.303424504160343] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.284729876939529, -20.303115366245439] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.284723693307356, -20.303062287951271] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.284710278710897, -20.302910423763265] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.284517471446314, -20.302766833113509] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.284093425043366, -20.30146516189177] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.284006886374925, -20.302851349875517] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.283953210478394, -20.301881242227399] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.283947281278678, -20.30189384388413] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.28393654334262, -20.302159541214074] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.283922167510219, -20.302146546450043] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.283896519129158, -20.302194979621902] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.283875485244032, -20.304104425168514] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.283874231573407, -20.304080131177781] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.283849722486337, -20.302419562814499] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.283855597543891, -20.304119839628093] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.283852859967716, -20.304066555320972] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.283823947252486, -20.303312374736262] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.283820836493149, -20.303666916965831] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.283812344384607, -20.302915477609968] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.283807879812969, -20.303105779964] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.283801575443164, -20.303340094526259] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.283798837915299, -20.303286810211947] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.283797817791729, -20.304313243507405] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.283525929230329, -20.302905562498903] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.283403220410378, -20.302424735181543] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.283342582379802, -20.30058581616078] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.283313297329876, -20.300832134698865] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.283309539749268, -20.300829361511465] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.283224032581195, -20.30293442872415] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.283208395565694, -20.301222297190783] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.283172901002246, -20.301261225732951] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.283076591056926, -20.301590070252079] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.283055348368592, -20.301580468574677] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.283008723410198, -20.301907412899265] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.282992790026313, -20.30187970299772] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.282990122690975, -20.302974270000821] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.282977316218641, -20.301931042888739] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.28289988007559, -20.30217961163558] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.282858769518072, -20.304292303646527] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.282854883170479, -20.304239027730869] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.282810974554152, -20.30394247117199] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.282806514431677, -20.303889289804744] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.282785105150701, -20.303917634844399] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.282779943374386, -20.303662986014459] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.282775483276239, -20.303609804643749] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.282754074024737, -20.303638149678733] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.282748894202065, -20.303288275795893] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.282722913540724, -20.303261542991567] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.282449379096448, -20.300361347584687] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.282444916516063, -20.300133345711014] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.282433510503971, -20.300329842587672] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.282419284440003, -20.300381534682423] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.282370875228033, -20.300701264279091] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.282321876464486, -20.300728365865808] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.282307650334516, -20.300780057953133] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.282236012060395, -20.301104836425406] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.282236357851239, -20.303578159353627] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.282223346612845, -20.303579700235261] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.282182181124256, -20.301208045136409] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.282171498663601, -20.301259801598324] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.282168094500207, -20.301672258304652] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.282155412603601, -20.302458365707427] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.282098155492349, -20.30220355635791] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.282090853655099, -20.301537485131799] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.282086341173461, -20.301536072645977] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.282070670935795, -20.302156958228981] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.282062611854641, -20.302166774691251] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.281988863523935, -20.303806019564568] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.28194658403531, -20.30378862139062] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.281932343691238, -20.303803723228025] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.28169104250464, -20.30373691778264] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.281686749728081, -20.303738936847058] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.281546750634448, -20.301412094150972] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.281454959114683, -20.300276749106317] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.281392645173533, -20.300489610046963] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.28138923753837, -20.300436240197524] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.281373763308117, -20.300487579975716] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.281358658735485, -20.300455798238712] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.281347959338781, -20.301774484094153] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.281327396473714, -20.301824234888119] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.281272159783008, -20.300848535458552] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.281270493081834, -20.30082054023659] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.281272579481254, -20.303518994698813] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.281255185921914, -20.302091376151523] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.281242945004486, -20.30205848929214] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.281203544599073, -20.301133629349085] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.281209142073401, -20.302081955824356] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.281188070251218, -20.301184969113873] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.281140124471264, -20.302329829863339] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.281089036988085, -20.301311275754294] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.281096898671933, -20.302360322040908] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.281028964236398, -20.30256527351693] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.280976701116266, -20.302544876385589] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.280936833991113, -20.303379698983132] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.280916598613253, -20.303387797596251] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.28088503973477, -20.303358123901596] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.280516813856352, -20.301143263069424] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.280441028718563, -20.301418380717251] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.280423346480227, -20.301469104153988] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.280297140968543, -20.301831504014665] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.280280240496012, -20.301021941873795] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.280283468368118, -20.30179916962998] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.279674068461098, -20.300906033615071] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.279620117320576, -20.300889894672185] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.279470913747396, -20.301005816030141] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.278861815068801, -20.301139915341498] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.278797641037613, -20.301313307650496] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.278755714783927, -20.301443803441611] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.278736399661533, -20.301493996584981] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.27856568737586, -20.3005063099707] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.278557523488779, -20.300515042885898] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.278320413769301, -20.300444768670189] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.278318199010798, -20.300489958153019] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.278284396436355, -20.300466805273736] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.278282425090737, -20.300448298616491] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.278279828904012, -20.300482016865384] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.278276469522083, -20.300457738162851] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.278076288247973, -20.300418092427268] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.277685183566092, -20.300463411017127] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.277597531401213, -20.300413095395495] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.277494338383249, -20.300511242339578] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.277114073599442, -20.299682828460213] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.277089518699661, -20.299946639163814] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.277041349924552, -20.30123153924206] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.277026966889309, -20.300528385926995] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.277029214338505, -20.300895990023971] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.277022475115082, -20.300260811931718] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.276996589184414, -20.30009358846587] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.276993372518241, -20.299993236805687] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.276991211238879, -20.299939857703396] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"cod_id": "12065260",
+				"tip_pn": "POS",
+				"fid_2": 1.0,
+				"nome": "ILHA DO FRADE",
+				"regiaoadmi": "V - Praia do Canto",
+				"caminhourl": "http://sistemas.vitoria.es.gov.br/webleis/Arquivos/2003/L6077.PDF",
+				"objectid": 46.0,
+				"codbairro": 26.0,
+				"codgeo": 26.0,
+				"shapestar": 359005.85979791998,
+				"shapestle": 5118.2320983114087
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.276968549858715, -20.299967398082902] }
+		}
+	]
 }

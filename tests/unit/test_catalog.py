@@ -8,6 +8,7 @@ import pytest
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
+
 def test_layers_json_schema():
     path = os.path.join(BASE_DIR, "src", "config", "layers.json")
     assert os.path.isfile(path), "src/config/layers.json ausente"
@@ -52,6 +53,7 @@ def test_layers_json_schema():
             assert "source" in l["metadata"]
             assert "method" in l["metadata"]
 
+
 def test_presets_json_schema():
     path = os.path.join(BASE_DIR, "src", "config", "presets.json")
     assert os.path.isfile(path), "src/config/presets.json ausente"
@@ -72,6 +74,7 @@ def test_presets_json_schema():
         assert "button_id" in p
         assert "active_layers" in p
         assert len(p["active_layers"]) > 0
+
 
 def test_public_config_copies_exist():
     assert os.path.isfile(os.path.join(BASE_DIR, "public", "config", "layers.json"))

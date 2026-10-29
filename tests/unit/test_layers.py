@@ -8,6 +8,7 @@ import pytest
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
+
 def test_map_js_exists_and_defines_panes_and_neighborhoods():
     map_js_path = os.path.join(BASE_DIR, "public", "js", "map.js")
     assert os.path.isfile(map_js_path), "public/js/map.js ausente"
@@ -34,6 +35,7 @@ def test_map_js_exists_and_defines_panes_and_neighborhoods():
         assert "lineVectorPane" in content
         assert "markerVectorPane" in content
 
+
 def test_controls_js_exists_and_tracks_coords():
     controls_js_path = os.path.join(BASE_DIR, "public", "js", "controls.js")
     assert os.path.isfile(controls_js_path), "public/js/controls.js ausente"
@@ -47,6 +49,7 @@ def test_controls_js_exists_and_tracks_coords():
         assert "cursor-coordinates" in content
         assert "zoom-level" in content
         assert "scale-indicator" in content
+
 
 def test_app_js_imports_map_and_controls():
     app_js_path = os.path.join(BASE_DIR, "public", "js", "app.js")

@@ -8,15 +8,16 @@
 
 ## Problem Statement
 
-Durante a apresentação e defesa acadêmica de monografia/TCC sobre análise espacial da arborização urbana no Espírito Santo, pesquisadores e avaliadores enfrentam uma barreira crítica de comunicação: depender exclusivamente de mapas estáticos impressos ou inseridos no corpo do texto em PDF limita a compreensão dinâmica da metodologia. O projeto de pesquisa desenvolveu um encadeamento complexo de etapas geoespaciais — englobando pré-processamento de imagens CBERS-4A (2m), cálculo de índices espectrais (MSAVI/NDVI), detecção de pixels vagos, análise de largura de calçadas por Medial Axis, buffers tridimensionais de exclusão física contra infraestrutura cinza (fiação aérea, postes, tubulações de água/esgoto) e seleção automatizada de espécies nativas recomendadas a partir de 5 volumes da literatura silvicultural. 
+Durante a apresentação e defesa acadêmica de monografia/TCC sobre análise espacial da arborização urbana no Espírito Santo, pesquisadores e avaliadores enfrentam uma barreira crítica de comunicação: depender exclusivamente de mapas estáticos impressos ou inseridos no corpo do texto em PDF limita a compreensão dinâmica da metodologia. O projeto de pesquisa desenvolveu um encadeamento complexo de etapas geoespaciais — englobando pré-processamento de imagens CBERS-4A (2m), cálculo de índices espectrais (MSAVI/NDVI), detecção de pixels vagos, análise de largura de calçadas por Medial Axis, buffers tridimensionais de exclusão física contra infraestrutura cinza (fiação aérea, postes, tubulações de água/esgoto) e seleção automatizada de espécies nativas recomendadas a partir de 5 volumes da literatura silvicultural.
 
 Sem uma ferramenta interativa dedicada, é impossível para a banca examinadora navegar em nível de microescala pelas calçadas, isolar camadas intermediárias, inspecionar atributos calculados de feições individuais ou contrastar visualmente os dados de entrada com os resultados finais. Por outro lado, utilizar softwares SIG completos de desktop (como o QGIS) durante uma defesa é inviável e propenso a falhas: a interface do QGIS é sobrecarregada de ferramentas desnecessárias, pesada para projetores, requer gerenciamento manual de dezenas de layers descontextualizados e não apresenta explicações metodológicas voltadas à oratória da banca.
 
 ## Solution
 
-Construir o **arbo-view**: uma aplicação web estática, leve, executável localmente em qualquer navegador moderno via servidor HTTP básico (sem dependência de backend de negócio ou banco de dados), baseada em HTML5, CSS3, JavaScript nativo (ES Modules) e Leaflet. 
+Construir o **arbo-view**: uma aplicação web estática, leve, executável localmente em qualquer navegador moderno via servidor HTTP básico (sem dependência de backend de negócio ou banco de dados), baseada em HTML5, CSS3, JavaScript nativo (ES Modules) e Leaflet.
 
 A aplicação organiza os dados geoespaciais dos quatro bairros metropolitanos estudados no Espírito Santo (Litorâneo em São Mateus, São Silvano em Colatina, Shell em Linhares e Ilha do Frade em Vitória) em cinco grupos semânticos correspondentes ao funil metodológico da pesquisa:
+
 1. **Imagens de Referência** (Composições CBERS-4A RGB e limites territoriais).
 2. **Diagnóstico da Vegetação** (Índices espectrais MSAVI/NDVI e máscaras de dossel existente).
 3. **Infraestrutura Urbana** (Calçadas vetorizadas, eixos viários, edificações, postes e redes).
@@ -24,6 +25,7 @@ A aplicação organiza os dados geoespaciais dos quatro bairros metropolitanos e
 5. **Resultados e Aptidão** (Métrica Espacial de Aptidão $ME_p \in [0, 100]$, agrupamentos viáveis e espécies arbóreas nativas ranqueadas).
 
 O visualizador disponibiliza:
+
 - Um **Painel Informativo Metodológico** dedicado, que contextualiza cientificamente a camada ativa (objetivo, arquivo de origem, parâmetros matemáticos, limitações e interpretação cartográfica).
 - Uma **Legenda Dinâmica**, que se adapta à camada selecionada com gradientes contínuos para rasters e categorias discretas para espécies botânicas e infraestrutura.
 - Um **Inspetor de Atributos Interativo**, permitindo clicar em qualquer feição vetorial (calçada, poste, cova de plantio) para examinar métricas reais calculadas pelo pipeline analítico (`arbo-process`).
@@ -65,11 +67,13 @@ O visualizador disponibiliza:
 ## Implementation Decisions
 
 ### 1. Architectural Strategy & Modules
+
 - **Static Decoupled Architecture:** Zero server-side business logic and zero SQL database. Execution relies on any standard static HTTP server (e.g. `python3 -m http.server 8000` or `npx serve`).
 - **Native ES Modules (Vanilla JS):** Modular ES6 JavaScript without compilation steps, Webpack, Vite, React, or complex bundling to guarantee long-term academic reproducibility and instant zero-install local startup.
 - **Leaflet 1.9+ Core:** The geographic engine handles tiled base layers, vector GeoJSON overlays, pan/zoom interaction, popups, and spatial bounds.
 
 ### 2. File and Directory Structure (`arbo-view`)
+
 ```text
 04_Codigo_e_Processamento/01_Scripts/arbo-view/
 ├── index.html                   # Shell HTML estruturado em 6 regiões
@@ -96,7 +100,9 @@ O visualizador disponibiliza:
 ```
 
 ### 3. Data Flow and Catalog Contract (`config/layers.json`)
+
 The catalog decouples data inventory from interface code:
+
 ```json
 {
   "neighborhoods": [
@@ -142,6 +148,7 @@ The catalog decouples data inventory from interface code:
 ```
 
 ### 4. Cartographic & Spatial Standards
+
 - **Coordinate Transformation:** All geospatial data derived from `03_Dados_e_Bases/` and `Outputs/` in UTM SIRGAS 2000 (EPSG:31984) must be reprojected to WGS84 (EPSG:4326) for GeoJSON and Web Mercator (EPSG:3857) for raster tiles.
 - **Raster Management:** Rasters are pre-rendered into standard Slippy Map Tile structures (`{z}/{x}/{y}.png`) or optimized bounding-box PNG overlays via `export_data_to_web.py` using GDAL/rasterio, preventing client-side RAM exhaustion.
 - **Layer Z-Index Ordering:** Leaflet map panes enforce strict cartographic layering:
@@ -156,16 +163,19 @@ The catalog decouples data inventory from interface code:
 ## Testing Decisions
 
 ### What Makes a Good Test
+
 - **Behavioral & Interaction Focus:** Verify observable DOM transformations, Leaflet layer state changes, event reactions, and catalog parsing resilience, rather than internal function variables.
 - **No Mocking of Leaflet Core when testing integration:** Use real headless DOM fixtures (e.g. via Vitest / Playwright / Python test server) where layer addition, removal, and opacity modifications are directly verified against the Leaflet map state.
 
 ### Modules Tested
+
 1. **Catalog & Preset Parser (`test_catalog.js` / `test_presets.js`):** Validates schema adherence of `layers.json`, handles missing files gracefully, detects circular dependencies, and confirms preset toggle logic.
 2. **Layer Factory & Coordinate Conversion (`test_layers.js`):** Confirms correct Leaflet layer creation (`L.geoJSON`, `L.tileLayer`, `L.imageOverlay`) and verifies GeoJSON coordinate winding order.
 3. **Attribute Inspector & Legend Engine (`test_inspect.js` / `test_legend.js`):** Tests attribute formatting (units, labels) and verifies gradient/discrete swatch DOM generation.
 4. **End-to-End Visual Smoke Test:** Confirms the application initializes with zero console errors, loads the default neighborhood, and toggles presentation mode seamlessly.
 
 ### Prior Art
+
 - Test patterns established in `04_Codigo_e_Processamento/01_Scripts/arbo-process/tests/` (137 automated pytest tests for data validation, spatial calculations, and cartographic neatlines).
 
 ---

@@ -19,14 +19,18 @@ BASE_DIR = Path(__file__).resolve().parent.parent.parent
 PUBLIC_DIR = BASE_DIR / "public"
 SCRIPTS_DIR = BASE_DIR / "src" / "scripts"
 
+
 def ensure_gpkg_converted():
     """Garante que as camadas essenciais em GeoJSON existam; se não, roda o conversor."""
     vitoria_postes = PUBLIC_DIR / "data/vitoria_ilhadofrade/vector/postes.geojson"
     if not vitoria_postes.exists() or vitoria_postes.stat().st_size < 500:
-        print("⚡ Camadas GeoJSON não detectadas ou vazias. Disparando conversor automático...")
+        print(
+            "⚡ Camadas GeoJSON não detectadas ou vazias. Disparando conversor automático..."
+        )
         convert_script = SCRIPTS_DIR / "convert_gpkg_to_geojson.py"
         if convert_script.exists():
             subprocess.run(["/usr/bin/python3", str(convert_script)])
+
 
 class ArboViewHTTPRequestHandler(http.server.SimpleHTTPRequestHandler):
     def __init__(self, *args, **kwargs):
@@ -49,20 +53,26 @@ class ArboViewHTTPRequestHandler(http.server.SimpleHTTPRequestHandler):
         if self.path == "/api/convert-gpkg":
             print("🔄 Requisição de conversão GPKG recebida via API.")
             convert_script = SCRIPTS_DIR / "convert_gpkg_to_geojson.py"
-            result = subprocess.run(["/usr/bin/python3", str(convert_script)], capture_output=True, text=True)
-            
+            result = subprocess.run(
+                ["/usr/bin/python3", str(convert_script)],
+                capture_output=True,
+                text=True,
+            )
+
             self.send_response(200 if result.returncode == 0 else 500)
             self.send_header("Content-Type", "application/json")
             self.end_headers()
-            
+
             response_data = {
                 "success": (result.returncode == 0),
-                "message": "Conversão concluída com sucesso!" if result.returncode == 0 else "Erro durante conversão",
-                "output": result.stdout[-500:] if result.stdout else result.stderr
+                "message": "Conversão concluída com sucesso!"
+                if result.returncode == 0
+                else "Erro durante conversão",
+                "output": result.stdout[-500:] if result.stdout else result.stderr,
             }
             self.wfile.write(str(response_data).replace("'", '"').encode("utf-8"))
             return
-            
+
         super().do_POST()
 
     def guess_type(self, path):
@@ -83,7 +93,7 @@ class ArboViewHTTPRequestHandler(http.server.SimpleHTTPRequestHandler):
 def run_server(port=DEFAULT_PORT):
     ensure_gpkg_converted()
     socketserver.TCPServer.allow_reuse_address = True
-    
+
     with socketserver.TCPServer(("", port), ArboViewHTTPRequestHandler) as httpd:
         print("=" * 68)
         print("🌿 Visualizador Geográfico — Arborização Urbana (arbo-view)")

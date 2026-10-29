@@ -32,7 +32,9 @@ try:
     import shapely
     import fiona
 except ImportError:
-    print("[ERRO] geopandas, pandas, shapely e fiona são necessários para a conversão de vetores.")
+    print(
+        "[ERRO] geopandas, pandas, shapely e fiona são necessários para a conversão de vetores."
+    )
     print("Execute com: /usr/bin/python3 src/scripts/convert_gpkg_to_geojson.py")
     sys.exit(1)
 
@@ -41,6 +43,7 @@ try:
     from rasterio.warp import calculate_default_transform, reproject, Resampling
     from PIL import Image
     import matplotlib.cm as cm
+
     RASTER_SUPPORT = True
 except ImportError:
     RASTER_SUPPORT = False
@@ -56,20 +59,25 @@ NEIGHBORHOODS = [
     "colatina_saosilvano",
     "linhares_shell",
     "saomateus_litoraneo",
-    "vitoria_ilhadofrade"
+    "vitoria_ilhadofrade",
 ]
+
 
 def find_latest_output_dir(neighborhood: str) -> Path | None:
     """Encontra a pasta de output mais recente do bairro ordenada por data/prefixo."""
     if not OUTPUT_BASE_DIR.exists():
         return None
-    matching_dirs = sorted([
-        d for d in OUTPUT_BASE_DIR.iterdir()
-        if d.is_dir() and d.name.endswith(neighborhood)
-    ])
+    matching_dirs = sorted(
+        [
+            d
+            for d in OUTPUT_BASE_DIR.iterdir()
+            if d.is_dir() and d.name.endswith(neighborhood)
+        ]
+    )
     if matching_dirs:
         return matching_dirs[-1]
     return None
+
 
 def find_first_existing(paths: list[Path | None]) -> Path | None:
     """Retorna o primeiro arquivo existente na lista."""
@@ -77,6 +85,7 @@ def find_first_existing(paths: list[Path | None]) -> Path | None:
         if p and p.exists():
             return p
     return None
+
 
 def get_layer_sources(neighborhood: str) -> dict[str, Path | None]:
     """Mapeia os caminhos dos arquivos GPKG para cada camada do bairro."""
@@ -87,60 +96,80 @@ def get_layer_sources(neighborhood: str) -> dict[str, Path | None]:
     sources = {}
 
     # 1. Limite Territorial
-    sources["bairro_limite"] = find_first_existing([
-        in_dir / "bairro/bairro_real.gpkg",
-        in_dir / "aoi" / f"aoi_{short_name}.gpkg",
-        in_dir / "aoi" / f"aoi_sao_mateus.gpkg",
-        in_dir / f"aoi_{short_name}.gpkg",
-        in_dir / "bairro" / f"{short_name.capitalize()} Bairro.gpkg"
-    ])
+    sources["bairro_limite"] = find_first_existing(
+        [
+            in_dir / "bairro/bairro_real.gpkg",
+            in_dir / "aoi" / f"aoi_{short_name}.gpkg",
+            in_dir / "aoi" / f"aoi_sao_mateus.gpkg",
+            in_dir / f"aoi_{short_name}.gpkg",
+            in_dir / "bairro" / f"{short_name.capitalize()} Bairro.gpkg",
+        ]
+    )
 
     # 2. Calçadas
-    sources["calcadas"] = find_first_existing([
-        in_dir / "calcada/calcada_real.gpkg",
-        latest_out / "01_Pixels_Vagos/largura_poligono_calcada_real.gpkg" if latest_out else None,
-        in_dir / "calcada/calcada_real_dissolve.gpkg",
-        in_dir / "calcada" / "Vitória - Calcadas - new melhor op.gpkg",
-        in_dir / "calcada" / "Linhares Calçada Final.gpkg"
-    ])
+    sources["calcadas"] = find_first_existing(
+        [
+            in_dir / "calcada/calcada_real.gpkg",
+            latest_out / "01_Pixels_Vagos/largura_poligono_calcada_real.gpkg"
+            if latest_out
+            else None,
+            in_dir / "calcada/calcada_real_dissolve.gpkg",
+            in_dir / "calcada" / "Vitória - Calcadas - new melhor op.gpkg",
+            in_dir / "calcada" / "Linhares Calçada Final.gpkg",
+        ]
+    )
 
     # 3. Postes
-    sources["postes"] = find_first_existing([
-        in_dir / "postes/postes_real.gpkg",
-        in_dir / "postes" / f"{short_name.capitalize()} Postes.gpkg",
-        in_dir / "Vitoria - Postes_reproj_norm_merged_valid.gpkg",
-        in_dir / "Linhares Postes.gpkg"
-    ])
+    sources["postes"] = find_first_existing(
+        [
+            in_dir / "postes/postes_real.gpkg",
+            in_dir / "postes" / f"{short_name.capitalize()} Postes.gpkg",
+            in_dir / "Vitoria - Postes_reproj_norm_merged_valid.gpkg",
+            in_dir / "Linhares Postes.gpkg",
+        ]
+    )
 
     # 4. Fiação Aérea: Baixa Tensão e Média Tensão SEPARADAS
-    sources["fiacao_baixa_tensao"] = find_first_existing([
-        in_dir / "fiacao/baixa_tensao.gpkg",
-        in_dir / "fiacao/Linhares - Eletrica Secundaria.gpkg",
-        in_dir / "fiacao/São Mateus - Tensão Baixa_gpkg_reproj_norm_merged_valid.gpkg",
-        in_dir / "fiacao/Vitória - Tensão Baixa - dissolvido_gpkg_reproj_norm_merged_valid.gpkg",
-        in_dir / "Colatina - Baixa Tensao_reproj_norm_merged_valid.gpkg"
-    ])
+    sources["fiacao_baixa_tensao"] = find_first_existing(
+        [
+            in_dir / "fiacao/baixa_tensao.gpkg",
+            in_dir / "fiacao/Linhares - Eletrica Secundaria.gpkg",
+            in_dir
+            / "fiacao/São Mateus - Tensão Baixa_gpkg_reproj_norm_merged_valid.gpkg",
+            in_dir
+            / "fiacao/Vitória - Tensão Baixa - dissolvido_gpkg_reproj_norm_merged_valid.gpkg",
+            in_dir / "Colatina - Baixa Tensao_reproj_norm_merged_valid.gpkg",
+        ]
+    )
 
-    sources["fiacao_media_tensao"] = find_first_existing([
-        in_dir / "fiacao/media_tensao.gpkg",
-        in_dir / "fiacao/Linhares Primaria.gpkg",
-        in_dir / "fiacao/São Mateus - Tensão Média_gpkg_reproj_norm_merged_valid.gpkg",
-        in_dir / "fiacao/Vitória - Tensão Média - dissolvido_gpkg_reproj_norm_merged_valid.gpkg",
-        in_dir / "São Mateus - Tensão Média_gpkg_reproj_norm_merged_valid.gpkg"
-    ])
+    sources["fiacao_media_tensao"] = find_first_existing(
+        [
+            in_dir / "fiacao/media_tensao.gpkg",
+            in_dir / "fiacao/Linhares Primaria.gpkg",
+            in_dir
+            / "fiacao/São Mateus - Tensão Média_gpkg_reproj_norm_merged_valid.gpkg",
+            in_dir
+            / "fiacao/Vitória - Tensão Média - dissolvido_gpkg_reproj_norm_merged_valid.gpkg",
+            in_dir / "São Mateus - Tensão Média_gpkg_reproj_norm_merged_valid.gpkg",
+        ]
+    )
 
     # 5. Redes Subterrâneas Hidrossanitárias (Água e Esgoto)
-    sources["rede_agua"] = find_first_existing([
-        in_dir / "agua/agua_real.gpkg",
-        in_dir / "agua" / f"{short_name.capitalize()} Agua.gpkg",
-        in_dir / f"agua_{short_name}.gpkg"
-    ])
+    sources["rede_agua"] = find_first_existing(
+        [
+            in_dir / "agua/agua_real.gpkg",
+            in_dir / "agua" / f"{short_name.capitalize()} Agua.gpkg",
+            in_dir / f"agua_{short_name}.gpkg",
+        ]
+    )
 
-    sources["rede_esgoto"] = find_first_existing([
-        in_dir / "esgoto/esgoto_real.gpkg",
-        in_dir / "esgoto" / f"{short_name.capitalize()} Esgoto.gpkg",
-        in_dir / f"esgoto_{short_name}.gpkg"
-    ])
+    sources["rede_esgoto"] = find_first_existing(
+        [
+            in_dir / "esgoto/esgoto_real.gpkg",
+            in_dir / "esgoto" / f"{short_name.capitalize()} Esgoto.gpkg",
+            in_dir / f"esgoto_{short_name}.gpkg",
+        ]
+    )
 
     # 6. Outputs mais recentes
     if latest_out:
@@ -150,7 +179,9 @@ def get_layer_sources(neighborhood: str) -> dict[str, Path | None]:
         me_list = list(latest_out.glob("02_Metrica_Espacial/metrica_espacial_*.gpkg"))
         sources["metrica_aptidao"] = me_list[0] if me_list else None
 
-        es_list = list(latest_out.glob("04_Selecao_Especies/especies_selecionadas_*.gpkg"))
+        es_list = list(
+            latest_out.glob("04_Selecao_Especies/especies_selecionadas_*.gpkg")
+        )
         sources["especies_selecionadas"] = es_list[0] if es_list else None
 
         md_list = list(latest_out.glob("03_Matriz_Decisao/matriz_decisao_*.gpkg"))
@@ -163,7 +194,10 @@ def get_layer_sources(neighborhood: str) -> dict[str, Path | None]:
 
     return sources
 
-def convert_single_gpkg(gpkg_path: Path, output_geojson_path: Path, layer_id: str) -> bool:
+
+def convert_single_gpkg(
+    gpkg_path: Path, output_geojson_path: Path, layer_id: str
+) -> bool:
     """Lê um GPKG, reprojeta para WGS 84 e salva GeoJSON limpo."""
     if not gpkg_path or not gpkg_path.exists():
         return False
@@ -175,7 +209,12 @@ def convert_single_gpkg(gpkg_path: Path, output_geojson_path: Path, layer_id: st
             return False
 
         geom_type = gdf.geom_type.iloc[0] if len(gdf) > 0 else ""
-        if "MultiPoint" in geom_type or layer_id in ["postes", "pixels_vagos", "metrica_aptidao", "especies_selecionadas"]:
+        if "MultiPoint" in geom_type or layer_id in [
+            "postes",
+            "pixels_vagos",
+            "metrica_aptidao",
+            "especies_selecionadas",
+        ]:
             if "Multi" in geom_type:
                 gdf = gdf.explode(index_parts=False).reset_index(drop=True)
 
@@ -188,13 +227,18 @@ def convert_single_gpkg(gpkg_path: Path, output_geojson_path: Path, layer_id: st
 
         output_geojson_path.parent.mkdir(parents=True, exist_ok=True)
         gdf.to_file(output_geojson_path, driver="GeoJSON")
-        print(f"  ✓ {layer_id}: {len(gdf)} feições [{gpkg_path.name}] -> {output_geojson_path.name}")
+        print(
+            f"  ✓ {layer_id}: {len(gdf)} feições [{gpkg_path.name}] -> {output_geojson_path.name}"
+        )
         return True
     except Exception as e:
         print(f"  [ERRO] Falha ao converter {gpkg_path.name}: {e}")
         return False
 
-def extract_and_convert_buffers(matriz_gpkg_path: Path, output_geojson_path: Path) -> bool:
+
+def extract_and_convert_buffers(
+    matriz_gpkg_path: Path, output_geojson_path: Path
+) -> bool:
     """Extrai todas as camadas de buffer (buffer_*) do GPKG da Matriz de Decisão, unifica e salva como GeoJSON WGS 84."""
     if not matriz_gpkg_path or not matriz_gpkg_path.exists():
         return False
@@ -203,7 +247,9 @@ def extract_and_convert_buffers(matriz_gpkg_path: Path, output_geojson_path: Pat
         layers = fiona.listlayers(matriz_gpkg_path)
         buffer_layers = [l for l in layers if l.startswith("buffer_")]
         if not buffer_layers:
-            print(f"  [VAZIO] Nenhuma camada de buffer encontrada em {matriz_gpkg_path.name}")
+            print(
+                f"  [VAZIO] Nenhuma camada de buffer encontrada em {matriz_gpkg_path.name}"
+            )
             return False
 
         gdfs = []
@@ -230,13 +276,23 @@ def extract_and_convert_buffers(matriz_gpkg_path: Path, output_geojson_path: Pat
 
         output_geojson_path.parent.mkdir(parents=True, exist_ok=True)
         combined.to_file(output_geojson_path, driver="GeoJSON")
-        print(f"  ✓ buffers_exclusao: {len(combined)} feições ({', '.join(buffer_layers)}) -> {output_geojson_path.name}")
+        print(
+            f"  ✓ buffers_exclusao: {len(combined)} feições ({', '.join(buffer_layers)}) -> {output_geojson_path.name}"
+        )
         return True
     except Exception as e:
-        print(f"  [ERRO BUFFERS] Falha ao extrair buffers de {matriz_gpkg_path.name}: {e}")
+        print(
+            f"  [ERRO BUFFERS] Falha ao extrair buffers de {matriz_gpkg_path.name}: {e}"
+        )
         return False
 
-def convert_geotiff_to_wgs84_png(tif_path: Path, output_png_path: Path, colormap_name: str = "YlGn", is_rgb: bool = False):
+
+def convert_geotiff_to_wgs84_png(
+    tif_path: Path,
+    output_png_path: Path,
+    colormap_name: str = "YlGn",
+    is_rgb: bool = False,
+):
     """
     Reprojeta o GeoTIFF para EPSG:4326 preservando referência geográfica milimétrica
     e gera PNG com canal alfa transparente. Retorna os bounds exatos [[latMin, lonMin], [latMax, lonMax]].
@@ -250,8 +306,13 @@ def convert_geotiff_to_wgs84_png(tif_path: Path, output_png_path: Path, colormap
             transform, width, height = calculate_default_transform(
                 src.crs, "EPSG:4326", src.width, src.height, *src.bounds
             )
-            left, bottom, right, top = rasterio.transform.array_bounds(height, width, transform)
-            exact_bounds = [[round(bottom, 6), round(left, 6)], [round(top, 6), round(right, 6)]]
+            left, bottom, right, top = rasterio.transform.array_bounds(
+                height, width, transform
+            )
+            exact_bounds = [
+                [round(bottom, 6), round(left, 6)],
+                [round(top, 6), round(right, 6)],
+            ]
 
             if is_rgb or src.count >= 3:
                 dest_bands = []
@@ -266,17 +327,24 @@ def convert_geotiff_to_wgs84_png(tif_path: Path, output_png_path: Path, colormap
                         dst_crs="EPSG:4326",
                         resampling=Resampling.bilinear,
                         src_nodata=src.nodata,
-                        dst_nodata=0
+                        dst_nodata=0,
                     )
                     dest_bands.append(dest_b)
-                
+
                 r, g, b = dest_bands
-                alpha = np.where((r <= 0) & (g <= 0) & (b <= 0), 0, 255).astype(np.uint8)
+                alpha = np.where((r <= 0) & (g <= 0) & (b <= 0), 0, 255).astype(
+                    np.uint8
+                )
+
                 def norm(arr):
                     valid = arr[arr > 0]
-                    if len(valid) == 0: return np.zeros_like(arr, dtype=np.uint8)
+                    if len(valid) == 0:
+                        return np.zeros_like(arr, dtype=np.uint8)
                     p2, p98 = np.percentile(valid, 2), np.percentile(valid, 98)
-                    return (np.clip((arr - p2) / (p98 - p2 + 1e-6), 0, 1) * 255).astype(np.uint8)
+                    return (np.clip((arr - p2) / (p98 - p2 + 1e-6), 0, 1) * 255).astype(
+                        np.uint8
+                    )
+
                 rgba = np.dstack([norm(r), norm(g), norm(b), alpha])
                 Image.fromarray(rgba, mode="RGBA").save(output_png_path)
             else:
@@ -290,16 +358,16 @@ def convert_geotiff_to_wgs84_png(tif_path: Path, output_png_path: Path, colormap
                     dst_crs="EPSG:4326",
                     resampling=Resampling.bilinear,
                     src_nodata=src.nodata,
-                    dst_nodata=np.nan
+                    dst_nodata=np.nan,
                 )
                 mask = np.isnan(dest) | (dest == -9999.0) | (dest <= -900)
                 valid = dest[~mask]
                 if len(valid) == 0:
                     return exact_bounds
-                
+
                 p2, p98 = np.percentile(valid, 2), np.percentile(valid, 98)
                 norm_arr = np.clip((dest - p2) / (p98 - p2 + 1e-6), 0, 1)
-                
+
                 if colormap_name == "gray":
                     uint8_gray = (norm_arr * 255).astype(np.uint8)
                     alpha = np.where(mask, 0, 255).astype(np.uint8)
@@ -309,13 +377,18 @@ def convert_geotiff_to_wgs84_png(tif_path: Path, output_png_path: Path, colormap
                     cmap = cm.get_cmap(colormap_name)
                     colored = cmap(norm_arr)
                     colored[mask, 3] = 0.0
-                    Image.fromarray((colored * 255).astype(np.uint8), mode="RGBA").save(output_png_path)
+                    Image.fromarray((colored * 255).astype(np.uint8), mode="RGBA").save(
+                        output_png_path
+                    )
 
-            print(f"  ✓ Raster reprojetado WGS84: {tif_path.name} -> {output_png_path.name}")
+            print(
+                f"  ✓ Raster reprojetado WGS84: {tif_path.name} -> {output_png_path.name}"
+            )
             return exact_bounds
     except Exception as e:
         print(f"  [ERRO RASTER] Falha ao converter {tif_path.name}: {e}")
         return None
+
 
 def sync_rasters(neighborhood: str) -> dict:
     """Sincroniza os rasters (RGB e MSAVI) e salva metadados de bounds geográficos exatos."""
@@ -326,30 +399,49 @@ def sync_rasters(neighborhood: str) -> dict:
     bounds_info = {}
 
     # 1. MSAVI
-    msavi_tif = find_first_existing([
-        target_raster_dir / "COL_PAN_CBERS_4A_WPM_20260611_196_138_L4_MSAVI.tif",
-        target_raster_dir / "msavi_mascarado_colatina_saosilvano.tif",
-        latest_out / "01_Pixels_Vagos" / f"msavi_mascarado_{neighborhood}.tif" if latest_out else None,
-        in_dir / f"{neighborhood[:3].upper()}_PAN_CBERS_4A_WPM_20260207_195_136_L4_MSAVI.tif"
-    ])
+    msavi_tif = find_first_existing(
+        [
+            target_raster_dir / "COL_PAN_CBERS_4A_WPM_20260611_196_138_L4_MSAVI.tif",
+            target_raster_dir / "msavi_mascarado_colatina_saosilvano.tif",
+            latest_out / "01_Pixels_Vagos" / f"msavi_mascarado_{neighborhood}.tif"
+            if latest_out
+            else None,
+            in_dir
+            / f"{neighborhood[:3].upper()}_PAN_CBERS_4A_WPM_20260207_195_136_L4_MSAVI.tif",
+        ]
+    )
     if not msavi_tif:
-        tifs = list(target_raster_dir.glob("*MSAVI*.tif")) or list(target_raster_dir.glob("*msavi*.tif"))
-        if tifs: msavi_tif = tifs[0]
+        tifs = list(target_raster_dir.glob("*MSAVI*.tif")) or list(
+            target_raster_dir.glob("*msavi*.tif")
+        )
+        if tifs:
+            msavi_tif = tifs[0]
 
     if msavi_tif:
-        b = convert_geotiff_to_wgs84_png(msavi_tif, target_raster_dir / "msavi.png", colormap_name="YlGn")
-        if b: bounds_info["msavi_raster"] = b
+        b = convert_geotiff_to_wgs84_png(
+            msavi_tif, target_raster_dir / "msavi.png", colormap_name="YlGn"
+        )
+        if b:
+            bounds_info["msavi_raster"] = b
 
     # 2. Imagem de Satélite RGB
-    rgb_tif = find_first_existing([
-        in_dir / "raster" / "COL_PAN_CBERS_4A_WPM_20260611_196_138_L4.tif",
-        in_dir / f"VIX_PAN_CBERS_4A_WPM_20240502_195_139_L4.tif",
-        in_dir / f"LIN_PAN_CBERS_4A_WPM_20240502_195_137_L4.tif",
-        in_dir / f"SM_PAN_CBERS_4A_WPM_20240502_195_137_L4.tif"
-    ])
+    rgb_tif = find_first_existing(
+        [
+            in_dir / "raster" / "COL_PAN_CBERS_4A_WPM_20260611_196_138_L4.tif",
+            in_dir / f"VIX_PAN_CBERS_4A_WPM_20240502_195_139_L4.tif",
+            in_dir / f"LIN_PAN_CBERS_4A_WPM_20240502_195_137_L4.tif",
+            in_dir / f"SM_PAN_CBERS_4A_WPM_20240502_195_137_L4.tif",
+        ]
+    )
     if rgb_tif:
-        b = convert_geotiff_to_wgs84_png(rgb_tif, target_raster_dir / "cbers_rgb.png", colormap_name="gray", is_rgb=False)
-        if b: bounds_info["satelite_rgb"] = b
+        b = convert_geotiff_to_wgs84_png(
+            rgb_tif,
+            target_raster_dir / "cbers_rgb.png",
+            colormap_name="gray",
+            is_rgb=False,
+        )
+        if b:
+            bounds_info["satelite_rgb"] = b
 
     # Salvar bounds específicos em metadata.json
     meta_path = target_raster_dir / "metadata.json"
@@ -358,6 +450,7 @@ def sync_rasters(neighborhood: str) -> dict:
 
     return bounds_info
 
+
 def compute_neighborhood_bounds_from_limits():
     """Calcula centróide e bounds dinâmicos a partir de bairro_limite.geojson de cada bairro."""
     neighborhood_meta = {}
@@ -365,7 +458,7 @@ def compute_neighborhood_bounds_from_limits():
         "colatina_saosilvano": "Colatina — São Silvano",
         "linhares_shell": "Linhares — Shell",
         "saomateus_litoraneo": "São Mateus — Litorâneo",
-        "vitoria_ilhadofrade": "Vitória — Ilha do Frade"
+        "vitoria_ilhadofrade": "Vitória — Ilha do Frade",
     }
 
     for n in NEIGHBORHOODS:
@@ -376,10 +469,14 @@ def compute_neighborhood_bounds_from_limits():
                 coords = []
                 for feat in data.get("features", []):
                     geom = feat.get("geometry", {})
+
                     def extract(c):
-                        if isinstance(c[0], (int, float)): coords.append(c)
+                        if isinstance(c[0], (int, float)):
+                            coords.append(c)
                         else:
-                            for sub in c: extract(sub)
+                            for sub in c:
+                                extract(sub)
+
                     if geom and "coordinates" in geom:
                         extract(geom["coordinates"])
                 if coords:
@@ -394,7 +491,10 @@ def compute_neighborhood_bounds_from_limits():
                         "name": name_map.get(n, n),
                         "center": [round(center_lat, 6), round(center_lon, 6)],
                         "zoom": 16,
-                        "bounds": [[round(min_lat, 6), round(min_lon, 6)], [round(max_lat, 6), round(max_lon, 6)]]
+                        "bounds": [
+                            [round(min_lat, 6), round(min_lon, 6)],
+                            [round(max_lat, 6), round(max_lon, 6)],
+                        ],
                     }
 
     # Salvar em public/config/neighborhood_bounds.json
@@ -408,18 +508,21 @@ def compute_neighborhood_bounds_from_limits():
     if layers_json_path.exists():
         with open(layers_json_path, "r", encoding="utf-8") as f:
             layers_data = json.load(f)
-        
+
         layers_data["neighborhoods"] = list(neighborhood_meta.values())
         with open(layers_json_path, "w", encoding="utf-8") as f:
             json.dump(layers_data, f, indent=2)
-        
+
         # Sincronizar em src/config/layers.json
         src_layers_json = REPO_ROOT / "src" / "config" / "layers.json"
         if src_layers_json.parent.exists():
             with open(src_layers_json, "w", encoding="utf-8") as f:
                 json.dump(layers_data, f, indent=2)
 
-    print(f"✓ Bounds dinâmicos calculados a partir dos limites para os {len(neighborhood_meta)} bairros.")
+    print(
+        f"✓ Bounds dinâmicos calculados a partir dos limites para os {len(neighborhood_meta)} bairros."
+    )
+
 
 def run_conversion():
     """Itera sobre todos os bairros e realiza a conversão de vetores, rasters e bounds dinâmicos."""
@@ -449,7 +552,7 @@ def run_conversion():
             "rede_esgoto": "rede_esgoto.geojson",
             "pixels_vagos": "pixels_vagos.geojson",
             "metrica_aptidao": "metrica_aptidao.geojson",
-            "especies_selecionadas": "especies_selecionadas.geojson"
+            "especies_selecionadas": "especies_selecionadas.geojson",
         }
 
         for layer_id, gpkg_file in sources.items():
@@ -459,7 +562,9 @@ def run_conversion():
                 if gpkg_file and extract_and_convert_buffers(gpkg_file, buf_out_path):
                     total_vector_converted += 1
                 elif not gpkg_file:
-                    print("  [PULADO] Nenhuma fonte GPKG disponível para 'buffers_exclusao'")
+                    print(
+                        "  [PULADO] Nenhuma fonte GPKG disponível para 'buffers_exclusao'"
+                    )
                 continue
 
             target_name = filename_map.get(layer_id, f"{layer_id}.geojson")
@@ -477,8 +582,11 @@ def run_conversion():
     compute_neighborhood_bounds_from_limits()
 
     print("\n" + "=" * 72)
-    print(f"✅ Sincronização concluída com sucesso! Total de {total_vector_converted} camadas vetoriais e rasters atualizados.")
+    print(
+        f"✅ Sincronização concluída com sucesso! Total de {total_vector_converted} camadas vetoriais e rasters atualizados."
+    )
     print("=" * 72)
+
 
 if __name__ == "__main__":
     run_conversion()

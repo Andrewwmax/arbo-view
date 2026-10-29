@@ -433,7 +433,8 @@ export class LayerManager {
 						};
 						// Se for metrica_aptidao, manter a cor RdYlGn calculada com base em me_p
 						if (config.id === "metrica_aptidao" && child.feature && child.feature.properties) {
-							const val = child.feature.properties.me_p !== undefined ? child.feature.properties.me_p : 0.0;
+							const val =
+								child.feature.properties.me_p !== undefined ? child.feature.properties.me_p : 0.0;
 							const dynamicColor = this.getRdYlGnColor(val, 0, 100);
 							childStyle.fillColor = dynamicColor;
 							childStyle.color = dynamicColor;

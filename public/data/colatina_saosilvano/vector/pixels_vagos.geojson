@@ -1,131 +1,1381 @@
 {
-"type": "FeatureCollection",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "ndvi": -0.23230743408203125, "largura_calcada_m": 2.99, "indice_vegetacao": -0.23230743408203125, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.640667638004672, -19.51957167631776 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.0, "largura_calcada_m": 2.67, "indice_vegetacao": 0.0, "tipo_indice": "MSAVI", "cluster_id": 39 }, "geometry": { "type": "Point", "coordinates": [ -40.636098124192181, -19.523984193322576 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.03558349609375, "largura_calcada_m": 2.63, "indice_vegetacao": -0.03558349609375, "tipo_indice": "MSAVI", "cluster_id": 4 }, "geometry": { "type": "Point", "coordinates": [ -40.640217865168701, -19.518455887757884 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.057037353515625, "largura_calcada_m": 2.63, "indice_vegetacao": 0.057037353515625, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.640718085103309, -19.518902909502813 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.0171966552734375, "largura_calcada_m": 2.58, "indice_vegetacao": 0.0171966552734375, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.641043449332059, -19.519026393542749 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.019805908203125, "largura_calcada_m": 2.58, "indice_vegetacao": 0.019805908203125, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.641558542225894, -19.519057842478485 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.05279541015625, "largura_calcada_m": 2.55, "indice_vegetacao": -0.05279541015625, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.640759312242182, -19.519209596291109 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.144256591796875, "largura_calcada_m": 2.54, "indice_vegetacao": -0.144256591796875, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.642869759812122, -19.518630497971245 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.079193115234375, "largura_calcada_m": 2.54, "indice_vegetacao": -0.079193115234375, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.641842678061522, -19.51887463855531 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.037139892578125, "largura_calcada_m": 2.54, "indice_vegetacao": 0.037139892578125, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.642356128139269, -19.518743538596663 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.0182342529296875, "largura_calcada_m": 2.52, "indice_vegetacao": -0.0182342529296875, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.643289714246883, -19.51868086884377 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.20758056640625, "largura_calcada_m": 2.51, "indice_vegetacao": -0.20758056640625, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.641328862314658, -19.518969615619827 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.010833740234375, "largura_calcada_m": 2.49, "indice_vegetacao": 0.010833740234375, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.643078915503494, -19.518574410239221 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.0878753662109375, "largura_calcada_m": 2.48, "indice_vegetacao": 0.0878753662109375, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.642127907948016, -19.518799798668947 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.039337158203125, "largura_calcada_m": 2.46, "indice_vegetacao": -0.039337158203125, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.641197055491133, -19.51913337372233 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.0516510009765625, "largura_calcada_m": 2.45, "indice_vegetacao": -0.0516510009765625, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.640473898573134, -19.519266373358143 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.0054779052734375, "largura_calcada_m": 2.45, "indice_vegetacao": -0.0054779052734375, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.64347852768018, -19.518498528819478 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.0, "largura_calcada_m": 2.45, "indice_vegetacao": 0.0, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.642584348150763, -19.518687278247327 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.01702117919921875, "largura_calcada_m": 2.43, "indice_vegetacao": 0.01702117919921875, "tipo_indice": "MSAVI", "cluster_id": 6 }, "geometry": { "type": "Point", "coordinates": [ -40.644399076803253, -19.519032030523402 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.29898834228515625, "largura_calcada_m": 2.42, "indice_vegetacao": -0.29898834228515625, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.643632134748174, -19.518605506855089 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.0343780517578125, "largura_calcada_m": 2.41, "indice_vegetacao": -0.0343780517578125, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.640949770216821, -19.519189805420446 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.02606201171875, "largura_calcada_m": 2.41, "indice_vegetacao": 0.02606201171875, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.642776082806293, -19.518793910652462 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.2726593017578125, "largura_calcada_m": 2.41, "indice_vegetacao": 0.2726593017578125, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.643821678235931, -19.518495409406981 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.06391143798828125, "largura_calcada_m": 2.4, "indice_vegetacao": -0.06391143798828125, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.642015166091099, -19.518963384157335 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.04404449462890625, "largura_calcada_m": 2.4, "indice_vegetacao": -0.04404449462890625, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.64250991728553, -19.518868578356759 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.007110595703125, "largura_calcada_m": 2.4, "indice_vegetacao": -0.007110595703125, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.643023549204308, -19.518755537274799 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.2828826904296875, "largura_calcada_m": 2.4, "indice_vegetacao": 0.2828826904296875, "tipo_indice": "MSAVI", "cluster_id": 0 }, "geometry": { "type": "Point", "coordinates": [ -40.643186544210224, -19.517905123692707 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.082427978515625, "largura_calcada_m": 2.3, "indice_vegetacao": 0.082427978515625, "tipo_indice": "MSAVI", "cluster_id": 8 }, "geometry": { "type": "Point", "coordinates": [ -40.643961518611967, -19.519126321442627 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.0841064453125, "largura_calcada_m": 2.23, "indice_vegetacao": 0.0841064453125, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.638100951550832, -19.522177875591826 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.01746368408203125, "largura_calcada_m": 2.22, "indice_vegetacao": -0.01746368408203125, "tipo_indice": "MSAVI", "cluster_id": 39 }, "geometry": { "type": "Point", "coordinates": [ -40.636268796636827, -19.523892336366529 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.0, "largura_calcada_m": 2.2, "indice_vegetacao": 0.0, "tipo_indice": "MSAVI", "cluster_id": 25 }, "geometry": { "type": "Point", "coordinates": [ -40.639643709976482, -19.52201939044847 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.00946044921875, "largura_calcada_m": 2.18, "indice_vegetacao": -0.00946044921875, "tipo_indice": "MSAVI", "cluster_id": 25 }, "geometry": { "type": "Point", "coordinates": [ -40.63954474419014, -19.521659039817873 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.08489990234375, "largura_calcada_m": 2.1, "indice_vegetacao": 0.08489990234375, "tipo_indice": "MSAVI", "cluster_id": 0 }, "geometry": { "type": "Point", "coordinates": [ -40.642577960704642, -19.518055152462264 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.107452392578125, "largura_calcada_m": 2.09, "indice_vegetacao": 0.107452392578125, "tipo_indice": "MSAVI", "cluster_id": 17 }, "geometry": { "type": "Point", "coordinates": [ -40.640541663261608, -19.520313378074352 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.086669921875, "largura_calcada_m": 2.07, "indice_vegetacao": 0.086669921875, "tipo_indice": "MSAVI", "cluster_id": 0 }, "geometry": { "type": "Point", "coordinates": [ -40.642920197817809, -19.517961731154568 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.131378173828125, "largura_calcada_m": 2.06, "indice_vegetacao": -0.131378173828125, "tipo_indice": "MSAVI", "cluster_id": 20 }, "geometry": { "type": "Point", "coordinates": [ -40.640740326831526, -19.521106321036822 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.007965087890625, "largura_calcada_m": 2.06, "indice_vegetacao": -0.007965087890625, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.63941487349679, -19.52012491251968 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.08001708984375, "largura_calcada_m": 2.06, "indice_vegetacao": 0.08001708984375, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.639583900300551, -19.519870505976083 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.1058197021484375, "largura_calcada_m": 2.05, "indice_vegetacao": 0.1058197021484375, "tipo_indice": "MSAVI", "cluster_id": 33 }, "geometry": { "type": "Point", "coordinates": [ -40.641802908800578, -19.522487478861866 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.2233428955078125, "largura_calcada_m": 2.05, "indice_vegetacao": 0.2233428955078125, "tipo_indice": "MSAVI", "cluster_id": 31 }, "geometry": { "type": "Point", "coordinates": [ -40.642392810159087, -19.522373746177283 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.21868896484375, "largura_calcada_m": 2.04, "indice_vegetacao": -0.21868896484375, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.640054671861513, -19.519288239023581 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.1421356201171875, "largura_calcada_m": 2.04, "indice_vegetacao": -0.1421356201171875, "tipo_indice": "MSAVI", "cluster_id": 17 }, "geometry": { "type": "Point", "coordinates": [ -40.640375189499501, -19.520820635956259 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.04218292236328125, "largura_calcada_m": 2.02, "indice_vegetacao": -0.04218292236328125, "tipo_indice": "MSAVI", "cluster_id": 17 }, "geometry": { "type": "Point", "coordinates": [ -40.640358130324501, -19.521019477200625 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.260162353515625, "largura_calcada_m": 2.01, "indice_vegetacao": 0.260162353515625, "tipo_indice": "MSAVI", "cluster_id": 33 }, "geometry": { "type": "Point", "coordinates": [ -40.641519679047299, -19.522760986803011 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.1390380859375, "largura_calcada_m": 2.0, "indice_vegetacao": -0.1390380859375, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.63988400647294, -19.519380099094555 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.026519775390625, "largura_calcada_m": 2.0, "indice_vegetacao": -0.026519775390625, "tipo_indice": "MSAVI", "cluster_id": 17 }, "geometry": { "type": "Point", "coordinates": [ -40.64060104333749, -19.520529588107348 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.27337646484375, "largura_calcada_m": 2.0, "indice_vegetacao": 0.27337646484375, "tipo_indice": "MSAVI", "cluster_id": 33 }, "geometry": { "type": "Point", "coordinates": [ -40.641651488174496, -19.522597228338036 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.1851959228515625, "largura_calcada_m": 1.99, "indice_vegetacao": -0.1851959228515625, "tipo_indice": "MSAVI", "cluster_id": 38 }, "geometry": { "type": "Point", "coordinates": [ -40.635484238685606, -19.523610437336334 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.0905914306640625, "largura_calcada_m": 1.98, "indice_vegetacao": -0.0905914306640625, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.638344965436687, -19.521796353584449 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.0134735107421875, "largura_calcada_m": 1.98, "indice_vegetacao": 0.0134735107421875, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.638776707631749, -19.521124131047721 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.022918701171875, "largura_calcada_m": 1.98, "indice_vegetacao": 0.022918701171875, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.637819535709205, -19.522631985868319 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.25279998779296875, "largura_calcada_m": 1.96, "indice_vegetacao": -0.25279998779296875, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.638511628518913, -19.521307157860935 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.242431640625, "largura_calcada_m": 1.96, "indice_vegetacao": -0.242431640625, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.639149796717994, -19.520307940118066 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.1280517578125, "largura_calcada_m": 1.96, "indice_vegetacao": -0.1280517578125, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.637516870054718, -19.522869539211388 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.108734130859375, "largura_calcada_m": 1.96, "indice_vegetacao": -0.108734130859375, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.637610554589941, -19.522706128772807 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.0055694580078125, "largura_calcada_m": 1.95, "indice_vegetacao": -0.0055694580078125, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.63977199068259, -19.519615926405525 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.1552581787109375, "largura_calcada_m": 1.92, "indice_vegetacao": -0.1552581787109375, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.639037232914653, -19.520489584780616 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.0283355712890625, "largura_calcada_m": 1.92, "indice_vegetacao": 0.0283355712890625, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.638964254274349, -19.520815369860294 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.011016845703125, "largura_calcada_m": 1.91, "indice_vegetacao": -0.011016845703125, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.641652220637994, -19.518894430332921 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.1562347412109375, "largura_calcada_m": 1.91, "indice_vegetacao": 0.1562347412109375, "tipo_indice": "MSAVI", "cluster_id": 38 }, "geometry": { "type": "Point", "coordinates": [ -40.635957762722114, -19.523299091254291 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.111419677734375, "largura_calcada_m": 1.9, "indice_vegetacao": -0.111419677734375, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.638098767095045, -19.521961146351728 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.1585845947265625, "largura_calcada_m": 1.9, "indice_vegetacao": 0.1585845947265625, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.644050993226102, -19.518547511606378 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.1663055419921875, "largura_calcada_m": 1.9, "indice_vegetacao": 0.1663055419921875, "tipo_indice": "MSAVI", "cluster_id": 29 }, "geometry": { "type": "Point", "coordinates": [ -40.635571382068669, -19.522796839317586 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.2263336181640625, "largura_calcada_m": 1.89, "indice_vegetacao": 0.2263336181640625, "tipo_indice": "MSAVI", "cluster_id": 29 }, "geometry": { "type": "Point", "coordinates": [ -40.635856258792572, -19.522685887074363 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.08599853515625, "largura_calcada_m": 1.88, "indice_vegetacao": -0.08599853515625, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.638342780701741, -19.52157962436176 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.069610595703125, "largura_calcada_m": 1.88, "indice_vegetacao": 0.069610595703125, "tipo_indice": "MSAVI", "cluster_id": 18 }, "geometry": { "type": "Point", "coordinates": [ -40.640178168382221, -19.520190239209434 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.21665191650390625, "largura_calcada_m": 1.88, "indice_vegetacao": 0.21665191650390625, "tipo_indice": "MSAVI", "cluster_id": 21 }, "geometry": { "type": "Point", "coordinates": [ -40.637957307665744, -19.521167681537136 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.28292083740234375, "largura_calcada_m": 1.86, "indice_vegetacao": -0.28292083740234375, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.639393987732142, -19.519944477763513 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.0378265380859375, "largura_calcada_m": 1.85, "indice_vegetacao": -0.0378265380859375, "tipo_indice": "MSAVI", "cluster_id": 38 }, "geometry": { "type": "Point", "coordinates": [ -40.635654365806452, -19.523464398591859 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.0150299072265625, "largura_calcada_m": 1.84, "indice_vegetacao": -0.0150299072265625, "tipo_indice": "MSAVI", "cluster_id": 25 }, "geometry": { "type": "Point", "coordinates": [ -40.639432180033921, -19.521840684736325 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.184173583984375, "largura_calcada_m": 1.83, "indice_vegetacao": -0.184173583984375, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.637798469146524, -19.522433490098631 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.1260223388671875, "largura_calcada_m": 1.83, "indice_vegetacao": -0.1260223388671875, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.64129511104592, -19.519403419658897 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.090118408203125, "largura_calcada_m": 1.83, "indice_vegetacao": -0.090118408203125, "tipo_indice": "MSAVI", "cluster_id": 40 }, "geometry": { "type": "Point", "coordinates": [ -40.637097490739599, -19.524769892026335 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.0053558349609375, "largura_calcada_m": 1.83, "indice_vegetacao": 0.0053558349609375, "tipo_indice": "MSAVI", "cluster_id": 29 }, "geometry": { "type": "Point", "coordinates": [ -40.636100278861441, -19.522304367681816 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.3187713623046875, "largura_calcada_m": 1.82, "indice_vegetacao": -0.3187713623046875, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.638755458153355, -19.520907574662122 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.0094757080078125, "largura_calcada_m": 1.82, "indice_vegetacao": 0.0094757080078125, "tipo_indice": "MSAVI", "cluster_id": 29 }, "geometry": { "type": "Point", "coordinates": [ -40.635930516908203, -19.522486528324897 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.16744232177734375, "largura_calcada_m": 1.82, "indice_vegetacao": 0.16744232177734375, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.644299372266808, -19.518599440134821 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.0637054443359375, "largura_calcada_m": 1.81, "indice_vegetacao": 0.0637054443359375, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.637988385394948, -19.522359519743958 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.1349945068359375, "largura_calcada_m": 1.8, "indice_vegetacao": -0.1349945068359375, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.639581531968972, -19.5196357160807 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.2603912353515625, "largura_calcada_m": 1.8, "indice_vegetacao": 0.2603912353515625, "tipo_indice": "MSAVI", "cluster_id": 21 }, "geometry": { "type": "Point", "coordinates": [ -40.637806249335007, -19.521313549453772 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.2820587158203125, "largura_calcada_m": 1.8, "indice_vegetacao": 0.2820587158203125, "tipo_indice": "MSAVI", "cluster_id": 32 }, "geometry": { "type": "Point", "coordinates": [ -40.642183466886053, -19.52241177273299 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.0, "largura_calcada_m": 1.79, "indice_vegetacao": 0.0, "tipo_indice": "MSAVI", "cluster_id": 16 }, "geometry": { "type": "Point", "coordinates": [ -40.64337692571516, -19.519763819440776 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.05428314208984375, "largura_calcada_m": 1.76, "indice_vegetacao": -0.05428314208984375, "tipo_indice": "MSAVI", "cluster_id": 14 }, "geometry": { "type": "Point", "coordinates": [ -40.643966633155387, -19.519632021662368 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.074432373046875, "largura_calcada_m": 1.74, "indice_vegetacao": -0.074432373046875, "tipo_indice": "MSAVI", "cluster_id": 28 }, "geometry": { "type": "Point", "coordinates": [ -40.642829830466042, -19.522225276206772 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.024688720703125, "largura_calcada_m": 1.74, "indice_vegetacao": -0.024688720703125, "tipo_indice": "MSAVI", "cluster_id": 1 }, "geometry": { "type": "Point", "coordinates": [ -40.64221538207218, -19.518022321112969 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.0553131103515625, "largura_calcada_m": 1.74, "indice_vegetacao": 0.0553131103515625, "tipo_indice": "MSAVI", "cluster_id": 29 }, "geometry": { "type": "Point", "coordinates": [ -40.634925550925466, -19.523037493027417 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.0606231689453125, "largura_calcada_m": 1.73, "indice_vegetacao": 0.0606231689453125, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.638551942093407, -19.521523541497814 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.0225677490234375, "largura_calcada_m": 1.7, "indice_vegetacao": -0.0225677490234375, "tipo_indice": "MSAVI", "cluster_id": 37 }, "geometry": { "type": "Point", "coordinates": [ -40.640929410742295, -19.522838595293397 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.0935821533203125, "largura_calcada_m": 1.69, "indice_vegetacao": -0.0935821533203125, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.638974089123167, -19.521790651097778 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.081756591796875, "largura_calcada_m": 1.69, "indice_vegetacao": -0.081756591796875, "tipo_indice": "MSAVI", "cluster_id": 10 }, "geometry": { "type": "Point", "coordinates": [ -40.642801352787444, -19.519407802372168 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.04681396484375, "largura_calcada_m": 1.68, "indice_vegetacao": -0.04681396484375, "tipo_indice": "MSAVI", "cluster_id": 39 }, "geometry": { "type": "Point", "coordinates": [ -40.636439468879637, -19.523800479262331 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.1043701171875, "largura_calcada_m": 1.67, "indice_vegetacao": -0.1043701171875, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.640915106303694, -19.519533305708212 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.023590087890625, "largura_calcada_m": 1.67, "indice_vegetacao": -0.023590087890625, "tipo_indice": "MSAVI", "cluster_id": 18 }, "geometry": { "type": "Point", "coordinates": [ -40.63995085635112, -19.520336800508801 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.2393341064453125, "largura_calcada_m": 1.67, "indice_vegetacao": 0.2393341064453125, "tipo_indice": "MSAVI", "cluster_id": 29 }, "geometry": { "type": "Point", "coordinates": [ -40.635381464019851, -19.52287080724513 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.26092529296875, "largura_calcada_m": 1.66, "indice_vegetacao": -0.26092529296875, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.640401105480784, -19.51961021956544 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.036102294921875, "largura_calcada_m": 1.66, "indice_vegetacao": -0.036102294921875, "tipo_indice": "MSAVI", "cluster_id": 15 }, "geometry": { "type": "Point", "coordinates": [ -40.642861100466966, -19.519660132952303 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.0396575927734375, "largura_calcada_m": 1.66, "indice_vegetacao": 0.0396575927734375, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.638742949526481, -19.52155793503794 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.11431884765625, "largura_calcada_m": 1.66, "indice_vegetacao": 0.11431884765625, "tipo_indice": "MSAVI", "cluster_id": 22 }, "geometry": { "type": "Point", "coordinates": [ -40.642419075415248, -19.521199452234907 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.1648101806640625, "largura_calcada_m": 1.66, "indice_vegetacao": 0.1648101806640625, "tipo_indice": "MSAVI", "cluster_id": 16 }, "geometry": { "type": "Point", "coordinates": [ -40.643167586078427, -19.519801846885937 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.13787841796875, "largura_calcada_m": 1.65, "indice_vegetacao": -0.13787841796875, "tipo_indice": "MSAVI", "cluster_id": 16 }, "geometry": { "type": "Point", "coordinates": [ -40.643719165766285, -19.519670396408735 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.1266937255859375, "largura_calcada_m": 1.64, "indice_vegetacao": 0.1266937255859375, "tipo_indice": "MSAVI", "cluster_id": 23 }, "geometry": { "type": "Point", "coordinates": [ -40.639788389412068, -19.52124139462957 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.2223663330078125, "largura_calcada_m": 1.64, "indice_vegetacao": 0.2223663330078125, "tipo_indice": "MSAVI", "cluster_id": 36 }, "geometry": { "type": "Point", "coordinates": [ -40.636619201813872, -19.522715106445819 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.09712982177734375, "largura_calcada_m": 1.63, "indice_vegetacao": -0.09712982177734375, "tipo_indice": "MSAVI", "cluster_id": 22 }, "geometry": { "type": "Point", "coordinates": [ -40.641789407788899, -19.521150984325956 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.02898406982421875, "largura_calcada_m": 1.63, "indice_vegetacao": -0.02898406982421875, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.639597863381653, -19.519364631775115 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.108154296875, "largura_calcada_m": 1.63, "indice_vegetacao": 0.108154296875, "tipo_indice": "MSAVI", "cluster_id": 22 }, "geometry": { "type": "Point", "coordinates": [ -40.642056489720666, -19.521166621085225 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.19197845458984375, "largura_calcada_m": 1.59, "indice_vegetacao": -0.19197845458984375, "tipo_indice": "MSAVI", "cluster_id": 17 }, "geometry": { "type": "Point", "coordinates": [ -40.640868853592472, -19.520617469697953 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.2631072998046875, "largura_calcada_m": 1.58, "indice_vegetacao": -0.2631072998046875, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.641124446337528, -19.519495280858052 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.2085113525390625, "largura_calcada_m": 1.58, "indice_vegetacao": 0.2085113525390625, "tipo_indice": "MSAVI", "cluster_id": 26 }, "geometry": { "type": "Point", "coordinates": [ -40.641682137056868, -19.521856391860641 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.187896728515625, "largura_calcada_m": 1.57, "indice_vegetacao": -0.187896728515625, "tipo_indice": "MSAVI", "cluster_id": 11 }, "geometry": { "type": "Point", "coordinates": [ -40.642170962291594, -19.519287092335674 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.007781982421875, "largura_calcada_m": 1.56, "indice_vegetacao": -0.007781982421875, "tipo_indice": "MSAVI", "cluster_id": 9 }, "geometry": { "type": "Point", "coordinates": [ -40.643351470809797, -19.519131867258622 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.2525482177734375, "largura_calcada_m": 1.55, "indice_vegetacao": -0.2525482177734375, "tipo_indice": "MSAVI", "cluster_id": 3 }, "geometry": { "type": "Point", "coordinates": [ -40.640770537273163, -19.518432810942269 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.13092803955078125, "largura_calcada_m": 1.54, "indice_vegetacao": -0.13092803955078125, "tipo_indice": "MSAVI", "cluster_id": 12 }, "geometry": { "type": "Point", "coordinates": [ -40.642438223627984, -19.51932078949018 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.0, "largura_calcada_m": 1.54, "indice_vegetacao": 0.0, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.639444075776055, -19.519239589414916 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.1089019775390625, "largura_calcada_m": 1.53, "indice_vegetacao": -0.1089019775390625, "tipo_indice": "MSAVI", "cluster_id": 35 }, "geometry": { "type": "Point", "coordinates": [ -40.63675119802906, -19.52256941198063 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.04973602294921875, "largura_calcada_m": 1.53, "indice_vegetacao": -0.04973602294921875, "tipo_indice": "MSAVI", "cluster_id": 7 }, "geometry": { "type": "Point", "coordinates": [ -40.642626673752169, -19.51910232877475 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.0251007080078125, "largura_calcada_m": 1.53, "indice_vegetacao": -0.0251007080078125, "tipo_indice": "MSAVI", "cluster_id": 19 }, "geometry": { "type": "Point", "coordinates": [ -40.639347178445547, -19.520974459779151 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.005859375, "largura_calcada_m": 1.53, "indice_vegetacao": 0.005859375, "tipo_indice": "MSAVI", "cluster_id": 13 }, "geometry": { "type": "Point", "coordinates": [ -40.641638081484388, -19.519382243507355 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.1501617431640625, "largura_calcada_m": 1.52, "indice_vegetacao": -0.1501617431640625, "tipo_indice": "MSAVI", "cluster_id": 10 }, "geometry": { "type": "Point", "coordinates": [ -40.64283765549029, -19.519226848605282 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.1534881591796875, "largura_calcada_m": 1.52, "indice_vegetacao": 0.1534881591796875, "tipo_indice": "MSAVI", "cluster_id": 27 }, "geometry": { "type": "Point", "coordinates": [ -40.64254185711696, -19.522029206644877 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.149139404296875, "largura_calcada_m": 1.51, "indice_vegetacao": -0.149139404296875, "tipo_indice": "MSAVI", "cluster_id": 30 }, "geometry": { "type": "Point", "coordinates": [ -40.636463594310825, -19.522409453819101 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.054412841796875, "largura_calcada_m": 1.51, "indice_vegetacao": -0.054412841796875, "tipo_indice": "MSAVI", "cluster_id": 34 }, "geometry": { "type": "Point", "coordinates": [ -40.636979789656564, -19.522549279760621 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.07727813720703125, "largura_calcada_m": 1.51, "indice_vegetacao": 0.07727813720703125, "tipo_indice": "MSAVI", "cluster_id": 2 }, "geometry": { "type": "Point", "coordinates": [ -40.64107501329034, -19.518375860488334 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.2994384765625, "largura_calcada_m": 1.51, "indice_vegetacao": 0.2994384765625, "tipo_indice": "MSAVI", "cluster_id": 24 }, "geometry": { "type": "Point", "coordinates": [ -40.643201439815968, -19.521264592497555 ] } },
-{ "type": "Feature", "properties": { "ndvi": -0.0826416015625, "largura_calcada_m": 1.5, "indice_vegetacao": -0.0826416015625, "tipo_indice": "MSAVI", "cluster_id": 17 }, "geometry": { "type": "Point", "coordinates": [ -40.640501347503097, -19.520096995024048 ] } },
-{ "type": "Feature", "properties": { "ndvi": 0.0095062255859375, "largura_calcada_m": 1.5, "indice_vegetacao": 0.0095062255859375, "tipo_indice": "MSAVI", "cluster_id": 5 }, "geometry": { "type": "Point", "coordinates": [ -40.640361154681742, -19.519429957951019 ] } }
-]
+	"type": "FeatureCollection",
+	"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+	"features": [
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.23230743408203125,
+				"largura_calcada_m": 2.99,
+				"indice_vegetacao": -0.23230743408203125,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.640667638004672, -19.51957167631776] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.0,
+				"largura_calcada_m": 2.67,
+				"indice_vegetacao": 0.0,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 39
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.636098124192181, -19.523984193322576] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.03558349609375,
+				"largura_calcada_m": 2.63,
+				"indice_vegetacao": -0.03558349609375,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 4
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.640217865168701, -19.518455887757884] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.057037353515625,
+				"largura_calcada_m": 2.63,
+				"indice_vegetacao": 0.057037353515625,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.640718085103309, -19.518902909502813] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.0171966552734375,
+				"largura_calcada_m": 2.58,
+				"indice_vegetacao": 0.0171966552734375,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.641043449332059, -19.519026393542749] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.019805908203125,
+				"largura_calcada_m": 2.58,
+				"indice_vegetacao": 0.019805908203125,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.641558542225894, -19.519057842478485] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.05279541015625,
+				"largura_calcada_m": 2.55,
+				"indice_vegetacao": -0.05279541015625,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.640759312242182, -19.519209596291109] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.144256591796875,
+				"largura_calcada_m": 2.54,
+				"indice_vegetacao": -0.144256591796875,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.642869759812122, -19.518630497971245] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.079193115234375,
+				"largura_calcada_m": 2.54,
+				"indice_vegetacao": -0.079193115234375,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.641842678061522, -19.51887463855531] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.037139892578125,
+				"largura_calcada_m": 2.54,
+				"indice_vegetacao": 0.037139892578125,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.642356128139269, -19.518743538596663] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.0182342529296875,
+				"largura_calcada_m": 2.52,
+				"indice_vegetacao": -0.0182342529296875,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.643289714246883, -19.51868086884377] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.20758056640625,
+				"largura_calcada_m": 2.51,
+				"indice_vegetacao": -0.20758056640625,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.641328862314658, -19.518969615619827] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.010833740234375,
+				"largura_calcada_m": 2.49,
+				"indice_vegetacao": 0.010833740234375,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.643078915503494, -19.518574410239221] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.0878753662109375,
+				"largura_calcada_m": 2.48,
+				"indice_vegetacao": 0.0878753662109375,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.642127907948016, -19.518799798668947] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.039337158203125,
+				"largura_calcada_m": 2.46,
+				"indice_vegetacao": -0.039337158203125,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.641197055491133, -19.51913337372233] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.0516510009765625,
+				"largura_calcada_m": 2.45,
+				"indice_vegetacao": -0.0516510009765625,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.640473898573134, -19.519266373358143] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.0054779052734375,
+				"largura_calcada_m": 2.45,
+				"indice_vegetacao": -0.0054779052734375,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.64347852768018, -19.518498528819478] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.0,
+				"largura_calcada_m": 2.45,
+				"indice_vegetacao": 0.0,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.642584348150763, -19.518687278247327] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.01702117919921875,
+				"largura_calcada_m": 2.43,
+				"indice_vegetacao": 0.01702117919921875,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 6
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.644399076803253, -19.519032030523402] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.29898834228515625,
+				"largura_calcada_m": 2.42,
+				"indice_vegetacao": -0.29898834228515625,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.643632134748174, -19.518605506855089] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.0343780517578125,
+				"largura_calcada_m": 2.41,
+				"indice_vegetacao": -0.0343780517578125,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.640949770216821, -19.519189805420446] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.02606201171875,
+				"largura_calcada_m": 2.41,
+				"indice_vegetacao": 0.02606201171875,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.642776082806293, -19.518793910652462] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.2726593017578125,
+				"largura_calcada_m": 2.41,
+				"indice_vegetacao": 0.2726593017578125,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.643821678235931, -19.518495409406981] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.06391143798828125,
+				"largura_calcada_m": 2.4,
+				"indice_vegetacao": -0.06391143798828125,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.642015166091099, -19.518963384157335] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.04404449462890625,
+				"largura_calcada_m": 2.4,
+				"indice_vegetacao": -0.04404449462890625,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.64250991728553, -19.518868578356759] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.007110595703125,
+				"largura_calcada_m": 2.4,
+				"indice_vegetacao": -0.007110595703125,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.643023549204308, -19.518755537274799] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.2828826904296875,
+				"largura_calcada_m": 2.4,
+				"indice_vegetacao": 0.2828826904296875,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 0
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.643186544210224, -19.517905123692707] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.082427978515625,
+				"largura_calcada_m": 2.3,
+				"indice_vegetacao": 0.082427978515625,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 8
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.643961518611967, -19.519126321442627] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.0841064453125,
+				"largura_calcada_m": 2.23,
+				"indice_vegetacao": 0.0841064453125,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.638100951550832, -19.522177875591826] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.01746368408203125,
+				"largura_calcada_m": 2.22,
+				"indice_vegetacao": -0.01746368408203125,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 39
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.636268796636827, -19.523892336366529] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.0,
+				"largura_calcada_m": 2.2,
+				"indice_vegetacao": 0.0,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 25
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.639643709976482, -19.52201939044847] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.00946044921875,
+				"largura_calcada_m": 2.18,
+				"indice_vegetacao": -0.00946044921875,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 25
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.63954474419014, -19.521659039817873] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.08489990234375,
+				"largura_calcada_m": 2.1,
+				"indice_vegetacao": 0.08489990234375,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 0
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.642577960704642, -19.518055152462264] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.107452392578125,
+				"largura_calcada_m": 2.09,
+				"indice_vegetacao": 0.107452392578125,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 17
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.640541663261608, -19.520313378074352] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.086669921875,
+				"largura_calcada_m": 2.07,
+				"indice_vegetacao": 0.086669921875,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 0
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.642920197817809, -19.517961731154568] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.131378173828125,
+				"largura_calcada_m": 2.06,
+				"indice_vegetacao": -0.131378173828125,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 20
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.640740326831526, -19.521106321036822] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.007965087890625,
+				"largura_calcada_m": 2.06,
+				"indice_vegetacao": -0.007965087890625,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.63941487349679, -19.52012491251968] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.08001708984375,
+				"largura_calcada_m": 2.06,
+				"indice_vegetacao": 0.08001708984375,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.639583900300551, -19.519870505976083] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.1058197021484375,
+				"largura_calcada_m": 2.05,
+				"indice_vegetacao": 0.1058197021484375,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 33
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.641802908800578, -19.522487478861866] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.2233428955078125,
+				"largura_calcada_m": 2.05,
+				"indice_vegetacao": 0.2233428955078125,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 31
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.642392810159087, -19.522373746177283] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.21868896484375,
+				"largura_calcada_m": 2.04,
+				"indice_vegetacao": -0.21868896484375,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.640054671861513, -19.519288239023581] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.1421356201171875,
+				"largura_calcada_m": 2.04,
+				"indice_vegetacao": -0.1421356201171875,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 17
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.640375189499501, -19.520820635956259] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.04218292236328125,
+				"largura_calcada_m": 2.02,
+				"indice_vegetacao": -0.04218292236328125,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 17
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.640358130324501, -19.521019477200625] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.260162353515625,
+				"largura_calcada_m": 2.01,
+				"indice_vegetacao": 0.260162353515625,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 33
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.641519679047299, -19.522760986803011] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.1390380859375,
+				"largura_calcada_m": 2.0,
+				"indice_vegetacao": -0.1390380859375,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.63988400647294, -19.519380099094555] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.026519775390625,
+				"largura_calcada_m": 2.0,
+				"indice_vegetacao": -0.026519775390625,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 17
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.64060104333749, -19.520529588107348] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.27337646484375,
+				"largura_calcada_m": 2.0,
+				"indice_vegetacao": 0.27337646484375,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 33
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.641651488174496, -19.522597228338036] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.1851959228515625,
+				"largura_calcada_m": 1.99,
+				"indice_vegetacao": -0.1851959228515625,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 38
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.635484238685606, -19.523610437336334] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.0905914306640625,
+				"largura_calcada_m": 1.98,
+				"indice_vegetacao": -0.0905914306640625,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.638344965436687, -19.521796353584449] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.0134735107421875,
+				"largura_calcada_m": 1.98,
+				"indice_vegetacao": 0.0134735107421875,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.638776707631749, -19.521124131047721] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.022918701171875,
+				"largura_calcada_m": 1.98,
+				"indice_vegetacao": 0.022918701171875,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.637819535709205, -19.522631985868319] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.25279998779296875,
+				"largura_calcada_m": 1.96,
+				"indice_vegetacao": -0.25279998779296875,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.638511628518913, -19.521307157860935] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.242431640625,
+				"largura_calcada_m": 1.96,
+				"indice_vegetacao": -0.242431640625,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.639149796717994, -19.520307940118066] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.1280517578125,
+				"largura_calcada_m": 1.96,
+				"indice_vegetacao": -0.1280517578125,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.637516870054718, -19.522869539211388] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.108734130859375,
+				"largura_calcada_m": 1.96,
+				"indice_vegetacao": -0.108734130859375,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.637610554589941, -19.522706128772807] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.0055694580078125,
+				"largura_calcada_m": 1.95,
+				"indice_vegetacao": -0.0055694580078125,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.63977199068259, -19.519615926405525] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.1552581787109375,
+				"largura_calcada_m": 1.92,
+				"indice_vegetacao": -0.1552581787109375,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.639037232914653, -19.520489584780616] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.0283355712890625,
+				"largura_calcada_m": 1.92,
+				"indice_vegetacao": 0.0283355712890625,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.638964254274349, -19.520815369860294] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.011016845703125,
+				"largura_calcada_m": 1.91,
+				"indice_vegetacao": -0.011016845703125,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.641652220637994, -19.518894430332921] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.1562347412109375,
+				"largura_calcada_m": 1.91,
+				"indice_vegetacao": 0.1562347412109375,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 38
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.635957762722114, -19.523299091254291] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.111419677734375,
+				"largura_calcada_m": 1.9,
+				"indice_vegetacao": -0.111419677734375,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.638098767095045, -19.521961146351728] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.1585845947265625,
+				"largura_calcada_m": 1.9,
+				"indice_vegetacao": 0.1585845947265625,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.644050993226102, -19.518547511606378] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.1663055419921875,
+				"largura_calcada_m": 1.9,
+				"indice_vegetacao": 0.1663055419921875,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 29
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.635571382068669, -19.522796839317586] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.2263336181640625,
+				"largura_calcada_m": 1.89,
+				"indice_vegetacao": 0.2263336181640625,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 29
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.635856258792572, -19.522685887074363] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.08599853515625,
+				"largura_calcada_m": 1.88,
+				"indice_vegetacao": -0.08599853515625,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.638342780701741, -19.52157962436176] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.069610595703125,
+				"largura_calcada_m": 1.88,
+				"indice_vegetacao": 0.069610595703125,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 18
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.640178168382221, -19.520190239209434] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.21665191650390625,
+				"largura_calcada_m": 1.88,
+				"indice_vegetacao": 0.21665191650390625,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 21
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.637957307665744, -19.521167681537136] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.28292083740234375,
+				"largura_calcada_m": 1.86,
+				"indice_vegetacao": -0.28292083740234375,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.639393987732142, -19.519944477763513] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.0378265380859375,
+				"largura_calcada_m": 1.85,
+				"indice_vegetacao": -0.0378265380859375,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 38
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.635654365806452, -19.523464398591859] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.0150299072265625,
+				"largura_calcada_m": 1.84,
+				"indice_vegetacao": -0.0150299072265625,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 25
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.639432180033921, -19.521840684736325] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.184173583984375,
+				"largura_calcada_m": 1.83,
+				"indice_vegetacao": -0.184173583984375,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.637798469146524, -19.522433490098631] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.1260223388671875,
+				"largura_calcada_m": 1.83,
+				"indice_vegetacao": -0.1260223388671875,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.64129511104592, -19.519403419658897] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.090118408203125,
+				"largura_calcada_m": 1.83,
+				"indice_vegetacao": -0.090118408203125,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 40
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.637097490739599, -19.524769892026335] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.0053558349609375,
+				"largura_calcada_m": 1.83,
+				"indice_vegetacao": 0.0053558349609375,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 29
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.636100278861441, -19.522304367681816] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.3187713623046875,
+				"largura_calcada_m": 1.82,
+				"indice_vegetacao": -0.3187713623046875,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.638755458153355, -19.520907574662122] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.0094757080078125,
+				"largura_calcada_m": 1.82,
+				"indice_vegetacao": 0.0094757080078125,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 29
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.635930516908203, -19.522486528324897] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.16744232177734375,
+				"largura_calcada_m": 1.82,
+				"indice_vegetacao": 0.16744232177734375,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.644299372266808, -19.518599440134821] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.0637054443359375,
+				"largura_calcada_m": 1.81,
+				"indice_vegetacao": 0.0637054443359375,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.637988385394948, -19.522359519743958] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.1349945068359375,
+				"largura_calcada_m": 1.8,
+				"indice_vegetacao": -0.1349945068359375,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.639581531968972, -19.5196357160807] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.2603912353515625,
+				"largura_calcada_m": 1.8,
+				"indice_vegetacao": 0.2603912353515625,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 21
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.637806249335007, -19.521313549453772] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.2820587158203125,
+				"largura_calcada_m": 1.8,
+				"indice_vegetacao": 0.2820587158203125,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 32
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.642183466886053, -19.52241177273299] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.0,
+				"largura_calcada_m": 1.79,
+				"indice_vegetacao": 0.0,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 16
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.64337692571516, -19.519763819440776] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.05428314208984375,
+				"largura_calcada_m": 1.76,
+				"indice_vegetacao": -0.05428314208984375,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 14
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.643966633155387, -19.519632021662368] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.074432373046875,
+				"largura_calcada_m": 1.74,
+				"indice_vegetacao": -0.074432373046875,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 28
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.642829830466042, -19.522225276206772] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.024688720703125,
+				"largura_calcada_m": 1.74,
+				"indice_vegetacao": -0.024688720703125,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 1
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.64221538207218, -19.518022321112969] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.0553131103515625,
+				"largura_calcada_m": 1.74,
+				"indice_vegetacao": 0.0553131103515625,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 29
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.634925550925466, -19.523037493027417] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.0606231689453125,
+				"largura_calcada_m": 1.73,
+				"indice_vegetacao": 0.0606231689453125,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.638551942093407, -19.521523541497814] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.0225677490234375,
+				"largura_calcada_m": 1.7,
+				"indice_vegetacao": -0.0225677490234375,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 37
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.640929410742295, -19.522838595293397] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.0935821533203125,
+				"largura_calcada_m": 1.69,
+				"indice_vegetacao": -0.0935821533203125,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.638974089123167, -19.521790651097778] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.081756591796875,
+				"largura_calcada_m": 1.69,
+				"indice_vegetacao": -0.081756591796875,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 10
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.642801352787444, -19.519407802372168] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.04681396484375,
+				"largura_calcada_m": 1.68,
+				"indice_vegetacao": -0.04681396484375,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 39
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.636439468879637, -19.523800479262331] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.1043701171875,
+				"largura_calcada_m": 1.67,
+				"indice_vegetacao": -0.1043701171875,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.640915106303694, -19.519533305708212] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.023590087890625,
+				"largura_calcada_m": 1.67,
+				"indice_vegetacao": -0.023590087890625,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 18
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.63995085635112, -19.520336800508801] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.2393341064453125,
+				"largura_calcada_m": 1.67,
+				"indice_vegetacao": 0.2393341064453125,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 29
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.635381464019851, -19.52287080724513] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.26092529296875,
+				"largura_calcada_m": 1.66,
+				"indice_vegetacao": -0.26092529296875,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.640401105480784, -19.51961021956544] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.036102294921875,
+				"largura_calcada_m": 1.66,
+				"indice_vegetacao": -0.036102294921875,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 15
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.642861100466966, -19.519660132952303] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.0396575927734375,
+				"largura_calcada_m": 1.66,
+				"indice_vegetacao": 0.0396575927734375,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.638742949526481, -19.52155793503794] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.11431884765625,
+				"largura_calcada_m": 1.66,
+				"indice_vegetacao": 0.11431884765625,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 22
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.642419075415248, -19.521199452234907] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.1648101806640625,
+				"largura_calcada_m": 1.66,
+				"indice_vegetacao": 0.1648101806640625,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 16
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.643167586078427, -19.519801846885937] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.13787841796875,
+				"largura_calcada_m": 1.65,
+				"indice_vegetacao": -0.13787841796875,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 16
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.643719165766285, -19.519670396408735] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.1266937255859375,
+				"largura_calcada_m": 1.64,
+				"indice_vegetacao": 0.1266937255859375,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 23
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.639788389412068, -19.52124139462957] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.2223663330078125,
+				"largura_calcada_m": 1.64,
+				"indice_vegetacao": 0.2223663330078125,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 36
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.636619201813872, -19.522715106445819] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.09712982177734375,
+				"largura_calcada_m": 1.63,
+				"indice_vegetacao": -0.09712982177734375,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 22
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.641789407788899, -19.521150984325956] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.02898406982421875,
+				"largura_calcada_m": 1.63,
+				"indice_vegetacao": -0.02898406982421875,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.639597863381653, -19.519364631775115] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.108154296875,
+				"largura_calcada_m": 1.63,
+				"indice_vegetacao": 0.108154296875,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 22
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.642056489720666, -19.521166621085225] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.19197845458984375,
+				"largura_calcada_m": 1.59,
+				"indice_vegetacao": -0.19197845458984375,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 17
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.640868853592472, -19.520617469697953] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.2631072998046875,
+				"largura_calcada_m": 1.58,
+				"indice_vegetacao": -0.2631072998046875,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.641124446337528, -19.519495280858052] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.2085113525390625,
+				"largura_calcada_m": 1.58,
+				"indice_vegetacao": 0.2085113525390625,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 26
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.641682137056868, -19.521856391860641] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.187896728515625,
+				"largura_calcada_m": 1.57,
+				"indice_vegetacao": -0.187896728515625,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 11
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.642170962291594, -19.519287092335674] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.007781982421875,
+				"largura_calcada_m": 1.56,
+				"indice_vegetacao": -0.007781982421875,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 9
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.643351470809797, -19.519131867258622] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.2525482177734375,
+				"largura_calcada_m": 1.55,
+				"indice_vegetacao": -0.2525482177734375,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 3
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.640770537273163, -19.518432810942269] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.13092803955078125,
+				"largura_calcada_m": 1.54,
+				"indice_vegetacao": -0.13092803955078125,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 12
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.642438223627984, -19.51932078949018] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.0,
+				"largura_calcada_m": 1.54,
+				"indice_vegetacao": 0.0,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.639444075776055, -19.519239589414916] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.1089019775390625,
+				"largura_calcada_m": 1.53,
+				"indice_vegetacao": -0.1089019775390625,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 35
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.63675119802906, -19.52256941198063] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.04973602294921875,
+				"largura_calcada_m": 1.53,
+				"indice_vegetacao": -0.04973602294921875,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 7
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.642626673752169, -19.51910232877475] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.0251007080078125,
+				"largura_calcada_m": 1.53,
+				"indice_vegetacao": -0.0251007080078125,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 19
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.639347178445547, -19.520974459779151] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.005859375,
+				"largura_calcada_m": 1.53,
+				"indice_vegetacao": 0.005859375,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 13
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.641638081484388, -19.519382243507355] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.1501617431640625,
+				"largura_calcada_m": 1.52,
+				"indice_vegetacao": -0.1501617431640625,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 10
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.64283765549029, -19.519226848605282] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.1534881591796875,
+				"largura_calcada_m": 1.52,
+				"indice_vegetacao": 0.1534881591796875,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 27
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.64254185711696, -19.522029206644877] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.149139404296875,
+				"largura_calcada_m": 1.51,
+				"indice_vegetacao": -0.149139404296875,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 30
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.636463594310825, -19.522409453819101] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.054412841796875,
+				"largura_calcada_m": 1.51,
+				"indice_vegetacao": -0.054412841796875,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 34
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.636979789656564, -19.522549279760621] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.07727813720703125,
+				"largura_calcada_m": 1.51,
+				"indice_vegetacao": 0.07727813720703125,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 2
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.64107501329034, -19.518375860488334] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.2994384765625,
+				"largura_calcada_m": 1.51,
+				"indice_vegetacao": 0.2994384765625,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 24
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.643201439815968, -19.521264592497555] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": -0.0826416015625,
+				"largura_calcada_m": 1.5,
+				"indice_vegetacao": -0.0826416015625,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 17
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.640501347503097, -19.520096995024048] }
+		},
+		{
+			"type": "Feature",
+			"properties": {
+				"ndvi": 0.0095062255859375,
+				"largura_calcada_m": 1.5,
+				"indice_vegetacao": 0.0095062255859375,
+				"tipo_indice": "MSAVI",
+				"cluster_id": 5
+			},
+			"geometry": { "type": "Point", "coordinates": [-40.640361154681742, -19.519429957951019] }
+		}
+	]
 }

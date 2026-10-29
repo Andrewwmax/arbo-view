@@ -4,79 +4,79 @@
    ======================================================== */
 
 body.presentation-mode {
-  /* Recolhimento suave dos painéis laterais */
-  --sidebar-left-width: 0px !important;
-  --sidebar-right-width: 0px !important;
+	/* Recolhimento suave dos painéis laterais */
+	--sidebar-left-width: 0px !important;
+	--sidebar-right-width: 0px !important;
 }
 
 body.presentation-mode .sidebar {
-  width: 0 !important;
-  opacity: 0 !important;
-  pointer-events: none !important;
-  overflow: hidden !important;
-  border: none !important;
-  box-shadow: none !important;
+	width: 0 !important;
+	opacity: 0 !important;
+	pointer-events: none !important;
+	overflow: hidden !important;
+	border: none !important;
+	box-shadow: none !important;
 }
 
 body.presentation-mode .header-region {
-  height: 48px;
-  padding: 0 1rem;
-  background: #0f172a;
+	height: 48px;
+	padding: 0 1rem;
+	background: #0f172a;
 }
 
 body.presentation-mode .sub-title {
-  display: none;
+	display: none;
 }
 
 body.presentation-mode .main-title {
-  font-size: 0.95rem;
+	font-size: 0.95rem;
 }
 
 body.presentation-mode .btn-preset {
-  padding: 0.25rem 0.5rem;
-  font-size: 0.72rem;
+	padding: 0.25rem 0.5rem;
+	font-size: 0.72rem;
 }
 
 body.presentation-mode .btn-primary {
-  display: none;
+	display: none;
 }
 
 body.presentation-mode .btn-floating-exit {
-  display: flex !important;
-  position: absolute;
-  top: 15px;
-  right: 15px;
-  z-index: 1200;
-  background-color: rgba(15, 23, 42, 0.85);
-  color: #ffffff;
-  padding: 0.5rem 0.85rem;
-  border-radius: 6px;
-  font-size: 0.78rem;
-  font-weight: 700;
-  border: 1px solid rgba(255, 255, 255, 0.25);
-  cursor: pointer;
-  box-shadow: var(--shadow-md);
-  backdrop-filter: blur(4px);
-  transition: all var(--transition-speed);
+	display: flex !important;
+	position: absolute;
+	top: 15px;
+	right: 15px;
+	z-index: 1200;
+	background-color: rgba(15, 23, 42, 0.85);
+	color: #ffffff;
+	padding: 0.5rem 0.85rem;
+	border-radius: 6px;
+	font-size: 0.78rem;
+	font-weight: 700;
+	border: 1px solid rgba(255, 255, 255, 0.25);
+	cursor: pointer;
+	box-shadow: var(--shadow-md);
+	backdrop-filter: blur(4px);
+	transition: all var(--transition-speed);
 }
 
 body.presentation-mode .btn-floating-exit:hover {
-  background-color: #dc2626;
-  border-color: #ef4444;
+	background-color: #dc2626;
+	border-color: #ef4444;
 }
 
 /* Legenda Flutuante em Modo Apresentação */
 body.presentation-mode .floating-presentation-legend {
-  display: block;
-  position: absolute;
-  bottom: 20px;
-  right: 20px;
-  z-index: 1100;
-  background-color: rgba(255, 255, 255, 0.92);
-  border: 1px solid var(--border-color);
-  border-radius: 8px;
-  padding: 0.75rem 1rem;
-  box-shadow: var(--shadow-md);
-  backdrop-filter: blur(6px);
-  max-width: 280px;
+	display: block;
+	position: absolute;
+	bottom: 20px;
+	right: 20px;
+	z-index: 1100;
+	background-color: rgba(255, 255, 255, 0.92);
+	border: 1px solid var(--border-color);
+	border-radius: 8px;
+	padding: 0.75rem 1rem;
+	box-shadow: var(--shadow-md);
+	backdrop-filter: blur(6px);
+	max-width: 280px;
 }

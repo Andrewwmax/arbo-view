@@ -9,6 +9,7 @@ import pytest
 
 REPO_ROOT = Path(__file__).resolve().parent.parent.parent
 
+
 def test_legend_js_exists_and_implements_methods():
     """legend.js deve existir e conter suporte a faixas do MEp, gradientes e símbolos vetoriais."""
     legend_js = REPO_ROOT / "public" / "js" / "legend.js"
@@ -23,6 +24,7 @@ def test_legend_js_exists_and_implements_methods():
     assert "Baixa Aptidão" in content
     assert "Moderada Aptidão" in content
     assert "Alta Aptidão" in content
+
 
 def test_inspect_js_exists_and_formats_popups():
     """inspect.js deve existir e formatar popups para calçadas, postes e espécies recomendadas."""
