@@ -30,8 +30,8 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   try {
     const catalogData = await catalogManager.load();
-    if (catalogData && catalogData.groups) {
-      layerManager.registerCatalog(catalogData.groups);
+    if (catalogData) {
+      layerManager.registerCatalog(catalogData.groups, catalogData.neighborhoods);
     }
     catalogManager.render();
   } catch (err) {
@@ -47,11 +47,11 @@ document.addEventListener("DOMContentLoaded", async () => {
     layerManager.setLayerOpacity(layerId, opacity);
   });
 
-  // 6. Carregar camadas configuradas inicialmente como visible: true
+  // 6. Carregar camadas configuradas inicialmente como visible: true (tanto raster quanto vetor)
   if (catalogManager.catalogData && catalogManager.catalogData.groups) {
     for (const group of catalogManager.catalogData.groups) {
       for (const layer of group.layers) {
-        if (layer.visible && layer.type === "geojson") {
+        if (layer.visible) {
           await layerManager.addLayer(layer);
         }
       }

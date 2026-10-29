@@ -1,6 +1,6 @@
 # Issue 05: Renderização de Rasters Contínuos e Índices Espectrais (MSAVI/NDVI)
 
-**Status:** `ready-for-agent`  
+**Status:** `closed`  
 **Tipo:** AFK  
 **Parent:** [.scratch/arbo-view/PRD.md](../PRD.md)
 
@@ -10,11 +10,11 @@ Implementar no módulo `js/layers.js` o carregamento e renderização de camadas
 
 ## Acceptance criteria
 
-- [ ] Suporte à renderização de rasters por `L.tileLayer` (`{z}/{x}/{y}.png`) e `L.imageOverlay` com bounds lat/lon precisos.
-- [ ] Ordem de sobreposição fixa: imagem de satélite na base, rasters espectrais semitransparentes intermediários e vetores no topo.
-- [ ] Controle deslizante de opacidade ajusta dinamicamente a transparência do raster sobre a imagem de satélite.
-- [ ] Tratamento de ausência de tiles com placeholder transparente ou aviso gracioso sem quebrar o loop do Leaflet.
-- [ ] Teste unitário e de integração verificando alinhamento e atualização de opacidade do raster.
+- [x] Suporte à renderização de rasters por `L.tileLayer` (`{z}/{x}/{y}.png`) e `L.imageOverlay` com bounds lat/lon precisos.
+- [x] Ordem de sobreposição fixa: imagem de satélite na base, rasters espectrais semitransparentes intermediários e vetores no topo.
+- [x] Controle deslizante de opacidade ajusta dinamicamente a transparência do raster sobre a imagem de satélite.
+- [x] Tratamento de ausência de tiles com placeholder transparente ou aviso gracioso sem quebrar o loop do Leaflet.
+- [x] Teste unitário e de integração verificando alinhamento e atualização de opacidade do raster.
 
 ## Blocked by
 

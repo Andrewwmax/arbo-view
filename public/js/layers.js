@@ -3,10 +3,16 @@
  * 
  * Responsável por:
  * 1. Carregar assincronamente arquivos GeoJSON em WGS 84 (EPSG:4326) via fetch() com cache em memória.
- * 2. Aplicar simbologias e estilos cartográficos temáticos estritos de acordo com o catálogo.
- * 3. Renderizar marcadores circulares (postes, covas, pixels) com raios e cores personalizadas.
- * 4. Controlar a visibilidade no mapa respeitando os Leaflet Panes hierárquicos.
- * 5. Controlar opacidade dinâmica em tempo real (0 a 1) para vetores e rasters.
+ * 2. Carregar camadas raster georreferenciadas (L.imageOverlay) e tiles piramidais (L.tileLayer).
+ * 3. Aplicar simbologias e estilos cartográficos temáticos estritos de acordo com o catálogo.
+ * 4. Renderizar marcadores circulares (postes, covas, pixels) com raios e cores personalizadas.
+ * 5. Controlar a visibilidade no mapa respeitando os Leaflet Panes hierárquicos:
+ *    - baseImagePane (200) -> Rasters de satélite/fundo
+ *    - rasterOverlayPane (400) -> Índices espectrais (MSAVI/NDVI)
+ *    - polygonVectorPane (450) -> Calçadas, dossel e buffers de exclusão
+ *    - lineVectorPane (500) -> Rede elétrica e eixos viários
+ *    - markerVectorPane (600) -> Postes e covas candidatas
+ * 6. Controlar opacidade dinâmica em tempo real (0 a 1) para vetores e rasters.
  */
 
 export class LayerManager {
@@ -26,21 +32,32 @@ export class LayerManager {
     // Definições de camadas do catálogo: { layerId: layerConfig }
     this.layerConfigs = new Map();
 
+    // Metadados dos bairros (limites geográficos para ImageOverlay): { neighborhoodId: { bounds, center, zoom } }
+    this.neighborhoods = new Map();
+
     // Callbacks para eventos de inspeção / clique
     this.onFeatureClickCallbacks = [];
   }
 
   /**
-   * Registra a lista de configurações de camadas conhecidas
+   * Registra a lista de configurações de camadas e bairros conhecidos
    * @param {Array<Object>} groups Grupos vindos de layers.json
+   * @param {Array<Object>} neighborhoods Lista de bairros vinda de layers.json
    */
-  registerCatalog(groups) {
-    if (!groups) return;
-    groups.forEach(group => {
-      group.layers.forEach(layer => {
-        this.layerConfigs.set(layer.id, layer);
+  registerCatalog(groups, neighborhoods = []) {
+    if (groups) {
+      groups.forEach(group => {
+        group.layers.forEach(layer => {
+          this.layerConfigs.set(layer.id, layer);
+        });
       });
-    });
+    }
+
+    if (neighborhoods) {
+      neighborhoods.forEach(n => {
+        this.neighborhoods.set(n.id, n);
+      });
+    }
   }
 
   /**
@@ -68,6 +85,19 @@ export class LayerManager {
    */
   resolveUrl(template) {
     return template.replace("{neighborhood}", this.currentNeighborhood);
+  }
+
+  /**
+   * Obtém os limites geográficos (lat/lon bounds) do bairro atual
+   * @returns {Array<Array<number>>} [[latMin, lonMin], [latMax, lonMax]]
+   */
+  getCurrentBounds() {
+    const neighborhood = this.neighborhoods.get(this.currentNeighborhood);
+    if (neighborhood && neighborhood.bounds) {
+      return neighborhood.bounds;
+    }
+    // Fallback padrão se não configurado
+    return [[-20.3070, -40.2930], [-20.2960, -40.2830]];
   }
 
   /**
@@ -116,11 +146,47 @@ export class LayerManager {
       }
     });
 
-    // Guardar referência de opacidade no objeto da camada
     geoJsonLayer._currentOpacity = initialOpacity;
     geoJsonLayer._layerConfig = layerConfig;
 
     return geoJsonLayer;
+  }
+
+  /**
+   * Cria uma camada Raster (L.imageOverlay ou L.tileLayer)
+   * @param {Object} layerConfig 
+   * @returns {L.Layer}
+   */
+  createRasterLayer(layerConfig) {
+    const paneName = layerConfig.pane || (layerConfig.id === "satelite_rgb" ? "baseImagePane" : "rasterOverlayPane");
+    const initialOpacity = layerConfig.opacity !== undefined ? layerConfig.opacity : 1.0;
+    const resolvedUrl = this.resolveUrl(layerConfig.url);
+
+    // Se for formato de tiles {z}/{x}/{y}
+    if (resolvedUrl.includes("{z}") && resolvedUrl.includes("{x}") && resolvedUrl.includes("{y}")) {
+      const tileLayer = L.tileLayer(resolvedUrl, {
+        pane: paneName,
+        opacity: initialOpacity,
+        maxZoom: 20,
+        errorTileUrl: "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" // GIF transparente
+      });
+      tileLayer._currentOpacity = initialOpacity;
+      tileLayer._layerConfig = layerConfig;
+      return tileLayer;
+    }
+
+    // Se for imagem estática georreferenciada (L.imageOverlay)
+    const bounds = layerConfig.bounds || this.getCurrentBounds();
+    const imageOverlay = L.imageOverlay(resolvedUrl, bounds, {
+      pane: paneName,
+      opacity: initialOpacity,
+      interactive: false,
+      alt: layerConfig.title || "Camada Raster"
+    });
+
+    imageOverlay._currentOpacity = initialOpacity;
+    imageOverlay._layerConfig = layerConfig;
+    return imageOverlay;
   }
 
   /**
@@ -175,7 +241,7 @@ export class LayerManager {
   }
 
   /**
-   * Adiciona uma camada ao mapa
+   * Adiciona uma camada ao mapa (vetorial ou raster)
    * @param {Object} layerConfig 
    */
   async addLayer(layerConfig) {
@@ -195,6 +261,11 @@ export class LayerManager {
         leafletLayer.addTo(this.map);
         this.activeLayers.set(layerId, leafletLayer);
         return leafletLayer;
+      } else if (layerConfig.type === "raster") {
+        const rasterLayer = this.createRasterLayer(layerConfig);
+        rasterLayer.addTo(this.map);
+        this.activeLayers.set(layerId, rasterLayer);
+        return rasterLayer;
       }
     } catch (err) {
       console.warn(`[LayerManager] Aviso: Não foi possível carregar a camada ${layerId} (${resolvedUrl}):`, err.message);
@@ -234,7 +305,7 @@ export class LayerManager {
   }
 
   /**
-   * Atualiza a opacidade de uma camada em tempo real
+   * Atualiza a opacidade de uma camada em tempo real (vetorial ou raster)
    * @param {string} layerId 
    * @param {number} opacity (0 a 1)
    */
@@ -263,6 +334,7 @@ export class LayerManager {
         });
       }
     } else if (typeof leafletLayer.setOpacity === "function") {
+      // Para L.imageOverlay ou L.tileLayer
       leafletLayer.setOpacity(opacity);
     }
   }
