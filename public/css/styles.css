@@ -666,3 +666,156 @@ html, body {
   overflow-x: auto;
   word-break: break-all;
 }
+
+/* Classes de Estilo para Legendas e Popups de Inspeção (Issue 07) */
+.legend-block {
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.legend-block:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.legend-block-title {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-bottom: 0.35rem;
+}
+
+.legend-symbol-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.73rem;
+  color: var(--text-main);
+  margin-bottom: 0.25rem;
+}
+
+.legend-swatch {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+}
+
+.legend-line-sample {
+  display: inline-block;
+  width: 18px;
+  height: 0;
+  flex-shrink: 0;
+}
+
+.legend-circle-sample {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.legend-continuous-wrapper {
+  margin-top: 0.25rem;
+}
+
+.legend-gradient-bar {
+  height: 10px;
+  border-radius: 3px;
+  width: 100%;
+}
+
+.legend-gradient-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.68rem;
+  color: var(--text-light);
+  margin-top: 0.15rem;
+  font-family: var(--font-mono);
+}
+
+/* Popups Leaflet Customizados */
+.arbo-popup-card {
+  font-family: var(--font-sans);
+  color: #0f172a;
+}
+
+.arbo-popup-header {
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 0.3rem;
+  margin-bottom: 0.4rem;
+}
+
+.arbo-popup-title {
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: var(--primary-700);
+}
+
+.arbo-popup-body {
+  font-size: 0.75rem;
+  line-height: 1.4;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.popup-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.popup-badge {
+  font-size: 0.65rem;
+  font-weight: 700;
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+}
+
+.badge-success { background: #dcfce7; color: #15803d; }
+.badge-danger { background: #fee2e2; color: #b91c1c; }
+.badge-warning { background: #ffedd5; color: #c2410c; }
+.badge-info { background: #e0f2fe; color: #0369a1; }
+
+.popup-score {
+  font-weight: 800;
+  color: #15803d;
+  font-size: 0.85rem;
+}
+
+.popup-species-box {
+  margin-top: 0.3rem;
+  background: #f8fafc;
+  padding: 0.4rem;
+  border-radius: 4px;
+}
+
+.popup-species-header {
+  font-weight: 700;
+  font-size: 0.72rem;
+  color: #166534;
+  margin-bottom: 0.2rem;
+}
+
+.popup-species-list {
+  padding-left: 0.9rem;
+  margin: 0;
+  font-size: 0.7rem;
+}
+
+.popup-species-item {
+  margin-bottom: 0.3rem;
+}
+
+.arbo-popup-footer {
+  margin-top: 0.4rem;
+  padding-top: 0.25rem;
+  border-top: 1px solid #f1f5f9;
+  font-size: 0.65rem;
+  color: var(--text-light);
+  font-family: var(--font-mono);
+}

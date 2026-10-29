@@ -8,6 +8,8 @@ import { CatalogManager } from "./catalog.js";
 import { PresetsManager } from "./presets.js";
 import { LayerManager } from "./layers.js";
 import { InfoPanelManager } from "./info.js";
+import { LegendManager } from "./legend.js";
+import { FeatureInspector } from "./inspect.js";
 
 console.log("🌿 arbo-view inicializado com sucesso.");
 
@@ -22,14 +24,21 @@ document.addEventListener("DOMContentLoaded", async () => {
     controlsManager.init();
   }
 
-  // 3. Inicialização do LayerManager (GeoJSON e Rasters)
+  // 3. Inicialização dos Módulos Especialistas
   const layerManager = new LayerManager(map);
-
-  // 4. Inicialização do Painel de Informações Metodológicas
   const infoManager = new InfoPanelManager("info-panel");
-  infoManager.renderEmptyState();
+  const legendManager = new LegendManager("legend-container");
+  const inspector = new FeatureInspector(map);
 
-  // 5. Inicialização e Carga do Catálogo de Camadas
+  infoManager.renderEmptyState();
+  legendManager.render();
+
+  // Conectar o inspetor aos cliques em feições capturados pelo LayerManager
+  layerManager.onFeatureClick((eventData) => {
+    inspector.inspect(eventData);
+  });
+
+  // 4. Inicialização e Carga do Catálogo de Camadas
   const catalogManager = new CatalogManager("config/layers.json");
   const presetsManager = new PresetsManager("config/presets.json");
 
@@ -43,11 +52,14 @@ document.addEventListener("DOMContentLoaded", async () => {
     console.error("Falha ao inicializar catálogo:", err);
   }
 
-  // 6. Conexão de Eventos do Catálogo ao LayerManager e InfoPanelManager
+  // 5. Conexão de Eventos do Catálogo ao LayerManager, InfoPanel e LegendManager
   catalogManager.on("layerToggle", async (layerId, visible, layerConfig) => {
     await layerManager.toggleLayer(layerId, visible, layerConfig);
     if (visible && layerConfig) {
       infoManager.renderLayerInfo(layerConfig);
+      legendManager.addLayerLegend(layerConfig);
+    } else {
+      legendManager.removeLayerLegend(layerId);
     }
   });
 
@@ -59,7 +71,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     infoManager.renderLayerInfo(layerConfig);
   });
 
-  // 7. Carregar camadas configuradas inicialmente como visible: true (tanto raster quanto vetor)
+  // 6. Carregar camadas configuradas inicialmente como visible: true
   let initialVisibleLayer = null;
   if (catalogManager.catalogData && catalogManager.catalogData.groups) {
     for (const group of catalogManager.catalogData.groups) {
@@ -67,21 +79,22 @@ document.addEventListener("DOMContentLoaded", async () => {
         if (layer.visible) {
           if (!initialVisibleLayer) initialVisibleLayer = layer;
           await layerManager.addLayer(layer);
+          legendManager.addLayerLegend(layer);
         }
       }
     }
   }
 
-  // Se houver camada ativa inicial, exibir suas informações
+  // Exibir informações da primeira camada ativa
   if (initialVisibleLayer) {
     infoManager.renderLayerInfo(initialVisibleLayer);
   }
 
-  // 8. Inicialização dos Presets
+  // 7. Inicialização dos Presets
   await presetsManager.load();
   presetsManager.init(async (activeLayerIds, preset) => {
     console.log(`Aplicando ${preset.title}:`, activeLayerIds);
-    // Atualizar checkboxes no DOM e sincronizar com LayerManager
+    // Atualizar checkboxes no DOM e sincronizar com LayerManager e Legenda
     document.querySelectorAll(".layer-checkbox").forEach(async (chk) => {
       const layerId = chk.id.replace("chk-", "");
       const shouldBeActive = activeLayerIds.includes(layerId);
@@ -91,10 +104,16 @@ document.addEventListener("DOMContentLoaded", async () => {
         item.classList.toggle("active", shouldBeActive);
       }
       await layerManager.toggleLayer(layerId, shouldBeActive);
+      const layerConfig = layerManager.layerConfigs.get(layerId);
+      if (shouldBeActive && layerConfig) {
+        legendManager.addLayerLegend(layerConfig);
+      } else {
+        legendManager.removeLayerLegend(layerId);
+      }
     });
   });
 
-  // 9. Seletores e Elementos da Interface
+  // 8. Seletores e Elementos da Interface
   const neighborhoodSelect = document.getElementById("neighborhood-select");
   const btnReset = document.getElementById("btn-reset-view");
   const btnPresent = document.getElementById("btn-presentation-mode");

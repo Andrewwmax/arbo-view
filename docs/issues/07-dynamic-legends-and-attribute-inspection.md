@@ -1,6 +1,6 @@
 # Issue 07: Legendas Dinâmicas e Inspetor de Atributos de Feições
 
-**Status:** `ready-for-agent`  
+**Status:** `closed`  
 **Tipo:** AFK  
 **Parent:** [.scratch/arbo-view/PRD.md](../PRD.md)
 
@@ -10,11 +10,11 @@ Implementar o módulo `js/legend.js` e o inspetor interativo de cliques `js/insp
 
 ## Acceptance criteria
 
-- [ ] Módulo `legend.js` gera gradientes contínuos em CSS para rasters e listas de símbolos discretos com rótulos para vetores.
-- [ ] Legenda da Métrica Espacial ($ME_p$) exibe as faixas: Inapto (0), Baixa Aptidão (1–39), Moderada Aptidão (40–69) e Alta Aptidão (70–100).
-- [ ] Clique em calçada exibe popup com largura média calculada (m) e status de acessibilidade ($\ge 1{,}5$m).
-- [ ] Clique em ponto de plantio exibe $ME_p$ e lista de espécies nativas recomendadas com dados botânicos (porte, copa, sistema radicular).
-- [ ] Testes unitários para renderização de legendas e formatação de atributos.
+- [x] Módulo `legend.js` gera gradientes contínuos em CSS para rasters e listas de símbolos discretos com rótulos para vetores.
+- [x] Legenda da Métrica Espacial ($ME_p$) exibe as faixas: Inapto (0), Baixa Aptidão (1–39), Moderada Aptidão (40–69) e Alta Aptidão (70–100).
+- [x] Clique em calçada exibe popup com largura média calculada (m) e status de acessibilidade ($\ge 1{,}5$m).
+- [x] Clique em ponto de plantio exibe $ME_p$ e lista de espécies nativas recomendadas com dados botânicos (porte, copa, sistema radicular).
+- [x] Testes unitários para renderização de legendas e formatação de atributos.
 
 ## Blocked by
 
